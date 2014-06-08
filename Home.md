@@ -6,20 +6,26 @@ The first is to gather, or write, as much documentation as we can about the vari
 
 The second is to write some best practices on how to write an API for a Bluetooth LE device.
 
-The intended audience for this is the casual programmer. We're assuming you've had an introduction to programming, most likely in something like [Arduino](http://www.arduino.cc),[Processing](http://www.processing.org),[PhoneGap](http://www.phonegap.com), or [node.js](http://www.nodejs.org). We assume you know basically what Bluetooth LE is, and that it's different from Bluetooth 2.0
+The intended audience for this is the casual programmer. We're assuming you've had an introduction to programming, most likely in something like [Arduino](http://www.arduino.cc),[Processing](http://www.processing.org),[PhoneGap](http://www.phonegap.com), or [node.js](http://www.nodejs.org). We assume you know basically what Bluetooth LE is, and that it's different from Bluetooth 2.0. We don't assume you're a professional programmer, and we'll do what we can to give you introductions to concepts you may not be familiar with as we go.
 
+#To Do
+* Write/find a good short overview of BLE vs BL2.0
+* Getting Started page for each board/library
 
-# Task List
-
-* write or link to a brief intro to Bluetooth and the differences between Bluetooth 2.0 and Bluetooth LE
-* getting started pages for:
+#Getting Started Guides
+* Adafruit's [Introduction to Bluetooth LE](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)
 
 
 #List of Devices and Libraries
-
-nrf8001 bluetooth chip
-* Adafruit's [nrf8001 board](https://www.adafruit.com/products/1697) 
- * library for the Adafruit board
+* Sandeep's [noble library](https://github.com/sandeepmistry/noble) for creating BLE central devices in node.js
+* Sandeep's [bleno library(https://github.com/sandeepmistry/bleno) for creating BLE peripheral devices in node.js
+* nrf8001 bluetooth chip
+ * Adafruit's [nrf8001 board](https://www.adafruit.com/products/1697) 
+ * [library for the Adafruit board](https://github.com/adafruit/Adafruit_nRF8001/)
  * [Getting Started guide](https://learn.adafruit.com/getting-started-with-the-nrf8001-bluefruit-le-breakout) for the Adafruit board
  * [Guan's Arduino library](https://github.com/guanix/arduino-nrf8001) for the nrf8001
 *  [HackManhattan's nrf51822 breakout board](http://dangerousprototypes.com/2013/05/19/hackmanhattans-nordic-nrf51822-breakout-board/)
+* [Jeff Rowberg's breakout board](http://www.inmojo.com/store/jeff-rowberg/item/ble112-bluetooth-low-energy-breakout/) for the [BlueGiga BLE112 module](https://www.bluegiga.com/en-US/products/bluetooth-4.0-modules/ble112-bluetooth--smart-module/)
+* RedBear [BLEMini](http://redbearlab.com/blemini/)
+* [TI SensorTag](http://www.ti.com/ww/en/wireless_connectivity/sensortag/index.shtml?DCMP=PPC_Google_TI&k_clickid=4854425a-ed82-7149-1ab5-00006ef0a4a3)
+ * Sandeep's [node.js library for sensorTag](https://github.com/sandeepmistry/node-sensortag)
