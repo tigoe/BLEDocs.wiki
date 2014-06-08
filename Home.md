@@ -29,5 +29,5 @@ The intended audience for this is the casual programmer. We're assuming you've h
 * RedBear [BLEMini](http://redbearlab.com/blemini/)
 * [TI SensorTag](http://www.ti.com/ww/en/wireless_connectivity/sensortag/index.shtml?DCMP=PPC_Google_TI&k_clickid=4854425a-ed82-7149-1ab5-00006ef0a4a3)
  * Sandeep's [node.js library for sensorTag](https://github.com/sandeepmistry/node-sensortag)
-* [DeviceFactory DF1](http://devicefactory.com/df1/)
-* [DeviceFactory device catalog](https://github.com/devicefactory/share/blob/master/docs/ble_product_catalog.md)
+* DeviceFactory [DF1](http://devicefactory.com/df1/)
+* DeviceFactory [device catalog](https://github.com/devicefactory/share/blob/master/docs/ble_product_catalog.md)
