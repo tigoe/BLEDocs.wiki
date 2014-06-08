@@ -12,12 +12,14 @@ The intended audience for this is the casual programmer. We're assuming you've h
 # Task List
 
 * write or link to a brief intro to Bluetooth and the differences between Bluetooth 2.0 and Bluetooth LE
+* getting started pages for:
+
 
 #List of Devices and Libraries
 
-* nrf8001 bluetooth chip
-..* Adafruit's [nrf8001 board](https://www.adafruit.com/products/1697) 
-..* library for the Adafruit board
-** [Getting Started guide](https://learn.adafruit.com/getting-started-with-the-nrf8001-bluefruit-le-breakout) for the Adafruit board
-** [Guan's Arduino library](https://github.com/guanix/arduino-nrf8001) for the nrf8001
+nrf8001 bluetooth chip
+* Adafruit's [nrf8001 board](https://www.adafruit.com/products/1697) 
+ * library for the Adafruit board
+ * [Getting Started guide](https://learn.adafruit.com/getting-started-with-the-nrf8001-bluefruit-le-breakout) for the Adafruit board
+ * [Guan's Arduino library](https://github.com/guanix/arduino-nrf8001) for the nrf8001
 *  [HackManhattan's nrf51822 breakout board](http://dangerousprototypes.com/2013/05/19/hackmanhattans-nordic-nrf51822-breakout-board/)
