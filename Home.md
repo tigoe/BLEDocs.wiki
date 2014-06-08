@@ -10,9 +10,11 @@ The intended audience for this is the casual programmer. We're assuming you've h
 
 
 # Task List
+
 * write or link to a brief intro to Bluetooth and the differences between Bluetooth 2.0 and Bluetooth LE
 
 #List of Devices and Libraries
+
 * nrf8001 bluetooth chip
 ** Adafruit's [nrf8001 board](https://www.adafruit.com/products/1697) 
 ** library for the Adafruit board
