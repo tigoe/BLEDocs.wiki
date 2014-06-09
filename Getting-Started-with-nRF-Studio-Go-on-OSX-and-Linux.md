@@ -25,23 +25,44 @@ PlayOnMac will run you through a setup wizard. PlayonMac requires XQuartz and wi
 
 ![Screenshot: PlayOnMac Main Window. Click "Install a Program"](images/nRFGoStudioMac/install.png)
 
-9) Select “Install a non-listed program”
+9. Select “Install a non-listed program”
 
 a. ![Screenshot: Installing A Non-Listed Program](images/nRFGoStudioMac/install-non-listed.png)
 
 b. ![Screenshot: You'll get an alert ...](images/nRFGoStudioMac/please-read-this.png)
 
-c. ![Screenshot: Manual Installation](images/nRFGoStudioMac/step1.png)
+c. The Manual Installation Wizard will open ![Screenshot: Manual Installation](images/nRFGoStudioMac/step1.png)
+
+d. Select "Install a program in a new virtual drive" ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/install-new-virtual-drive.png)
+
+e. You can leave all the options unchecked and click Next. ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/unselect-all.png)
+
+f. Click the Browse button and browse to your nrf Go studio installer (likely named nrfgostudio_win-32_1.16.1_installer.msi) ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/browse-and-select.png)
+
+![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/selected.png)
 
 
+g. Agree to the end user license agreement ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/eula.png)
 
 
-Select Typical
+h. Select Typical ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/select-typical.png)
+
+i. Install the CDC driver ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/install-cdc.png)
+
+j. Agree to another EULA ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-eula.png)
+
+k. You can use the default install location ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-location.png)
+
+l. Finally, the install begins ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-installs.png)
+
+m. Choose the program in PlayOnMac that you want to create a shortcut for. This will show up on your Desktop ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make-shortcut.png)
 
 
+m. Name the shortcut ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make-shortcut-name.png)
 
 
+10. From the File menu, choose New -> nRF8001
+
+11. Click nRFGoStudio ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/click-nrfgostudio.png)
 
 
-
-File -> New -> nRF8001
