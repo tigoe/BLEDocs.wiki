@@ -22,6 +22,7 @@ The intended audience for this is the casual programmer. We're assuming you've h
 
 
 #List of Devices and Libraries
+* [Getting Started with nRF Studio Go on OSX or Linux]()
 * Sandeep's [noble library](https://github.com/sandeepmistry/noble) for creating BLE central devices in node.js
 * Sandeep's [bleno library](https://github.com/sandeepmistry/bleno) for creating BLE peripheral devices in node.js
 * nrf8001 bluetooth chip
