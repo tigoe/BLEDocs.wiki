@@ -17,7 +17,7 @@ The intended audience for this is the casual programmer. We're assuming you've h
 * Sandeep: write a guide to getting NrfGoStudio working on the Mac
 
 #Getting Started Guides
-* [An overview of Bluetooth LE]
+* [An overview of Bluetooth LE]()
 * Adafruit's [Introduction to Bluetooth LE](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)
 
 
