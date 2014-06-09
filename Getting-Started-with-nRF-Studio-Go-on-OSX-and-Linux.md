@@ -13,7 +13,7 @@ PlayOnMac will run you through a setup wizard. PlayonMac requires XQuartz and wi
 
 
 
-![Screenshot: PlayOnMac First Use]()
+![Screenshot: PlayOnMac First Use](images/nRFGoStudioMac/install-app.png)
 
 ![Screenshot: Install XQuartz for me]()
 
