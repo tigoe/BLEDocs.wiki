@@ -11,8 +11,11 @@ The intended audience for this is the casual programmer. We're assuming you've h
 #To Do
 * Write/find a good short overview of BLE vs BL2.0
 * Getting Started page for each board/library
-* Tom: write overview of the diff between BLE and BL2.0
-* Al: write an overview of the different BLE radio vendors
+* Al: finish overview of the different BLE boards and products
+* Full walkthrough of creating a custom service in nRFGoStudio
+* Installing BGScript and CC Debugger on Mac?
+* Full walkthrough of doing same in BGScript
+* Tackle the phoneGap Plugin
 
 * Sandeep: write a guide to getting NrfGoStudio working on the Mac
 
