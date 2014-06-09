@@ -4,7 +4,7 @@ Bluetooth 4.0 includes both traditional Bluetooth, now labeled “Bluetooth Clas
 
 If you’ve used other digital radios with a microcontroller, including older Bluetooth radios, you’re probably used to thinking about the radios as an asynchronous serial connection. Basically, you have a serial pipe connecting your microcontroller and the radio, and then your radio talks to a second radio, creating a wireless serial pipe between two computers.  Once the two computers are connected, the sending computer shoves bytes down the pipe at the receiver, and the receiver reads them, first in first out. That’s not how Bluetooth LE works.
 
-![Serial port wireless model vs. Bluetooth LE publish/subscribe wireless model](images/pipeVsbox.svg)
+![Serial port wireless model vs. Bluetooth LE publish/subscribe wireless model](images/pipeVsbox.png)
 
 Instead of a pipe, think Bluetooth LE as a bunch of boxes. The boxes are characteristics, and they are bundled in services.  If you’re the sender, you just put the latest data in each box and don’t worry about whether the receiver’s read them or not. If you’re the receiver, you pair with the sender, then read the boxes you want. If a given characteristic is readable and writable, then the sender and receiver can both change it. 
 
