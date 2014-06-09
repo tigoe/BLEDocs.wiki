@@ -11,6 +11,10 @@ The intended audience for this is the casual programmer. We're assuming you've h
 #To Do
 * Write/find a good short overview of BLE vs BL2.0
 * Getting Started page for each board/library
+* Tom: write overview of the diff between BLE and BL2.0
+* Al: write an overview of the different BLE radio vendors
+
+* Sandeep: write a guide to getting NrfGoStudio working on the Mac
 
 #Getting Started Guides
 * Adafruit's [Introduction to Bluetooth LE](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)
