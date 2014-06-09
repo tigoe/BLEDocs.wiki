@@ -1,5 +1,5 @@
-1) Download and install [PlayOnMac](http://www.playonmac.com/en/)
-2) Download [nRFGoStudio installer (32-bit) version 1.16.1](http://www.nordicsemi.com/chi/nordic/Products/nRFgo-Studio/nRFgo-Studio-Win32/22286).  Note that 1.17.0 crashed on OS X 10.9 as of 2014-06-09
+1. Download and install [PlayOnMac](http://www.playonmac.com/en/)
+2. Download [nRFGoStudio installer (32-bit) version 1.16.1](http://www.nordicsemi.com/chi/nordic/Products/nRFgo-Studio/nRFgo-Studio-Win32/22286).  Note that 1.17.0 crashed on OS X 10.9 as of 2014-06-09
 3) Open PlayOnMac disk image
 4) Drag PlayOnMac to Applications folder
 5) Eject the PlayOnMac DMGr
