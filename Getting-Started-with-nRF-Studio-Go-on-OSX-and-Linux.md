@@ -29,10 +29,11 @@ PlayOnMac will run you through a setup wizard. PlayonMac requires XQuartz and wi
 
 9) Select “Install a non-listed program”
 
-![Screenshot: Installing A Non-Listed Program]()
+a. ![Screenshot: Installing A Non-Listed Program]()
 
+b. ![Screenshot: Installing A Non-Listed Program]()
 
-
+c. ![Screenshot: Installing A Non-Listed Program]()
 
 
 
