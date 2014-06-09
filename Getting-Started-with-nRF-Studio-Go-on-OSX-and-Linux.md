@@ -10,22 +10,12 @@ PlayOnMac will run you through a setup wizard. PlayonMac requires XQuartz and wi
 7. Double click XQuartz.pkg to install.
 8. XQuartz will install X11 if necessary. My machine installed XQuartz and then updated XQuartz, so there’s a lot of clicking Next or OK.  After installing XQuartz, I re-ran the PlayonMac installer and it installed the Microsoft fonts.
 
+![Screenshot: PlayOnMac Manual Installation](step1.png)
+![Screenshot: PLayOnMac Manual Installation](step2.png)
+![Screenshot: PLayOnMac Manual Installation](step3.png)
+![Screenshot: PLayOnMac Manual Installation](step4.png)
+![Screenshot: PLayOnMac Manual Installation](step5.png)
 
-![Screenshot: PlayOnMac First Use](images/nRFGoStudioMac/playonmac-first-use.png)
-
-![Screenshot: Download XQuartz for me](images/nRFGoStudioMac/please-download-xquartz-for-me.png)
-
-![Screenshot: XQuartz  Pkg](images/nRFGoStudioMac/xquartz-pkg.png)
-
-![Screenshot: XQuartz Installer](images/nRFGoStudioMac/xquartz-installer.png)
-
-![Screenshot: Log out and Log in to make X11 the default server](images/nRFGoStudioMac/xquartz-log-out.png)
-
-![Screenshot: Updating X11](x11-update.png)
-
-![Screenshot: XQuartz updated!]()
-
-![Screenshot: Installing Microsoft Fonts]()
 
 9) Select “Install a non-listed program”
 
