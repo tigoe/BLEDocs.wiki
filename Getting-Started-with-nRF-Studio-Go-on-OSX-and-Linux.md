@@ -47,22 +47,23 @@ g. Agree to the end user license agreement ![Screenshot: PlayOnMac Wizard ](imag
 
 h. Select Typical ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/select-typical.png)
 
-i. Install the CDC driver ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/install-cdc.png)
+i. Install ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/step12.png)
 
-j. Agree to another EULA ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-eula.png)
+j. Install the CDC driver ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/install-cdc.png)
 
-k. You can use the default install location ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-location.png)
+k. Agree to another EULA ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-eula.png)
 
-l. Finally, the install begins ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-installs.png)
+l. You can use the default install location ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-location.png)
 
-m. Choose the program in PlayOnMac that you want to create a shortcut for. This will show up on your Desktop ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make-shortcut.png)
+m. Finally, the install begins ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-installs.png)
+
+n. Choose the program in PlayOnMac that you want to create a shortcut for. This will show up on your Desktop ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make-shortcut.png)
 
 
-m. Name the shortcut ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make-shortcut-name.png)
+o. Name the shortcut ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make-shortcut-name.png)
 
 
 10. From the File menu, choose New -> nRF8001
 
 11. Click nRFGoStudio ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/click-nrfgostudio.png)
-
 
