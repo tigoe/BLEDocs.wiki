@@ -1,25 +1,20 @@
+# Bluetooth Low Energy compared with Bluetooth Classic
 
-The radios don't always follow the spec. Some radios do, some don't.  Al, outline this.
-
-Note from Zach: the TI 1.7 stack is broken. The RSSI value that you get is only valid for the first packet received. If you pull it from the register it’s fine, but the convenience functions don’t update it for subsequent packets.
-
-Concepts/overview
-Bluetooth Low Energy compared with Bluetooth Classic
 Bluetooth 4.0 includes both traditional Bluetooth, now labeled “Bluetooth Classic”, and the new Bluetooth Low Energy (Bluetooth LE, or BLE). BLE is optimized for low power use at low data rates, and was designed to operate from simple lithium coin cell batteries.
 
 If you’ve used other digital radios with a microcontroller, including older Bluetooth radios, you’re probably used to thinking about the radios as an asynchronous serial connection. Basically, you have a serial pipe connecting your microcontroller and the radio, and then your radio talks to a second radio, creating a wireless serial pipe between two computers.  Once the two computers are connected, the sending computer shoves bytes down the pipe at the receiver, and the receiver reads them, first in first out. That’s not how Bluetooth LE works.
 
-
+[insert image here] 
 
 Instead of a pipe, think Bluetooth LE as a bunch of boxes. The boxes are characteristics, and they are bundled in services.  If you’re the sender, you just put the latest data in each box and don’t worry about whether the receiver’s read them or not. If you’re the receiver, you pair with the sender, then read the boxes you want. If a given characteristic is readable and writable, then the sender and receiver can both change it. 
 
 The key difference here is that Bluetooth LE data is exchanged asynchronously. You don’t wait for it to come down a pipe to you.  When you want it, you read it. If you’re sending data, you don’t bother to connect to a receiver, you just publish it and let receivers get it when they want it.
 
-###So how do I know when to read a characteristic?
+## So how do I know when to read a characteristic?
 
 The Bluetooth LE specification includes a mechanism known as *notify* that lets you know when data’s changed. When you write a notify characteristic, the characteristic is automatically sent to the receiver, without the receiver explicitly issuing a “read” command. This is commonly used for streaming data such as accelerometer or other sensor readings. There’s a variation on this spec called *indicate* which works similarly, but in the indicate specification, the reader sends an acknowledgement of the pushed data.
 
-###But I Really Want A Serial Port!
+## But I Really Want A Serial Port!
 
 Sorry, Bluetooth LE doesn’t really include a serial port service. And once you get used to the publish and subscribe model, you probably won’t miss it. If you really have to make something like a serial port, you could do it by writing an interface that wraps a notify characteristic in a byte buffer to “look like” a serial port. But that’s more trouble than it’s worth.
 
