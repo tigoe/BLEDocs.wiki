@@ -18,7 +18,7 @@ The intended audience for this is the casual programmer. We're assuming you've h
 
 #List of Devices and Libraries
 * Sandeep's [noble library](https://github.com/sandeepmistry/noble) for creating BLE central devices in node.js
-* Sandeep's [bleno library(https://github.com/sandeepmistry/bleno) for creating BLE peripheral devices in node.js
+* Sandeep's [bleno library](https://github.com/sandeepmistry/bleno) for creating BLE peripheral devices in node.js
 * nrf8001 bluetooth chip
  * Adafruit's [nrf8001 board](https://www.adafruit.com/products/1697) 
  * [library for the Adafruit board](https://github.com/adafruit/Adafruit_nRF8001/)
