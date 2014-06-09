@@ -53,24 +53,30 @@ If the actuators are motors, the commands may not just be “on” and “off”
 There are many application areas that have older standard data protocols that could fit in 20 bytes and could be implemented on top of Bluetooth LE. When designing a new service, it’s worthwhile to look to see what industry standard already exists for your application. For example, the DMX-512 standard or ACN standard for lighting; the MIDI standard for musical controllers, samplers and synths; and so forth.
 
 ### Read/write/notify/indicate
+
 From the central’s point of view, there are 4 things it can do “to” a characteristic:
-*Read*. Ask the peripheral to send back the current value of the characteristic. Often used for characteristics that don’t change very often, for example characteristics used for configuration, version numbers, etc.
-*Write*. Modify the value of the characteristic. Often used for things that are like commands, for example telling the peripheral to turn a motor on or off.
-*Indicate* and *Notify*. Ask the peripheral to continuously send updated values of the characteristic, without the central having to constantly ask for it.
+
+* *Read*. Ask the peripheral to send back the current value of the characteristic. Often used for characteristics that don’t change very often, for example characteristics used for configuration, version numbers, etc.
+* *Write*. Modify the value of the characteristic. Often used for things that are like commands, for example telling the peripheral to turn a motor on or off.
+* *Indicate* and *Notify*. Ask the peripheral to continuously send updated values of the characteristic, without the central having to constantly ask for it.
+
 The direction of “read” and “write” can get a little confusing when you look at things from the point of view of your Arduino connected to the peripheral, since one end’s read is the other end’s write. nRFgo Studio has helpful arrows indicating which direction data travels over the air:
 
-Advertising and GAP
+### Advertising and GAP
+
 Advertising is how BLE devices let other devices know that they exist. Advertising packets can contain a device name, some other information, and also a list of the services it provides. iOS apps using Core Bluetooth will typically try to discover peripherals that advertise a certain service it is looking for, so that it will not have to sift through all the peripherals that might be in the area.
 
 Advertising packets have a limited size. You will only be able to fit a single 128-bit service UUID in the packet. Make sure the device name is not too long, or you won’t even be able to fit that.
 
 You can provide additional services that are not advertised. Central will learn about them through the connection/bonding process. Non-advertised services cannot be used to discover devices. Sometimes this is not an issue. You may have a custom device with a custom service, but in your app you may know that it also provides the Battery Service and other services.
-###GATT
+
+### GATT
 
 The Bluetooth LE protocol operates on multiple layers. GATT is the layer that defines services and characteristics and enables read/write/notify/indicate operations on them. In nRFgo Studio, GATT related things are defined in the tab “GATT Services”.
 
 There are also lower layers of the specification, for example the L2CAP layer that handles connections. In most circumstances, you will not encounter BLE related acronyms other than GATT and GAP.
-###Connection Characteristics
+
+### Connection Characteristics
 When a peripheral trying to connect to a master, it will send out “connect” packets at regular intervals. Most BLE devices will not be connected most of the time, so the connection interval is an important determinant of battery life. In general, you can let this interval be longer than you might expect. If you switch from a very short connection interval to, say, a 1-second one, the consequence would be that it will take the central up to 1 second to connect. For most applications this is not a big deal.
 
 It is easiest to use BLE without any security. BLE also defines various security schemes, that depend on what kind of user interface is connected to central or peripheral. For example, if the peripheral has a display that can display a pairing code, and the central has a way to enter that (this would be the case if central is a phone or computer), then a higher level of security can be achieved than if both central and peripheral have neither a display nor a keypad.
@@ -118,7 +124,9 @@ In general, you will see the following types of BLE boards:
 
 In the following, we will assume that you have a board that has just the radio.
 #### SPI
-The Serial Peripheral Interface, or SPI, is the way that nRF8001 and most other BLE modules connect to your Arduino. The basic pins are MOSI (data from Arduino to BLE), MISO (data from BLE to Arduino), SCK (clock). The two additional pins are REQN and RDYN. Sometimes you will also have access to RESET.
+The Serial Peripheral Interface, or SPI, is the way that nRF8001 and most other BLE modules connect to your Arduino. The basic pins are MOSI (data from Arduino to BLE), MISO (data from BLE to Arduino), SCK (clock). The two additional pins are REQN and RDYN. REQN is analogous to what many SPI devices call Slave Select or SS. Sometimes you will also have access to RESET.
+
+If you have other SPI devices, it may be possible to share the MOSI, MISO and SCK pins with the other devices, and have a separate SS pin for the other devices. Sharing the SPI lines is easiest to do when all the devices run the same SPI mode. nRF8001 uses SPI mode 0, which is fairly common, but it has the least significant bit of each byte first, which is uncommon.
 
 #### Texas Instruments CC254x
 CC2540 was arguably the first BLE SoC on the market. They contain 8 bit 8051 core with bluetooth radio. It contains various useful peripherals, and supports upto 256kbytes of flash with 16kbytes of ram. There are two popular development kits available from TI that uses CC2540/1. 
