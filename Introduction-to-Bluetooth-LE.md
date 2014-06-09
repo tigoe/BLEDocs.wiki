@@ -70,6 +70,8 @@ Advertising packets have a limited size. You will only be able to fit a single 1
 
 You can provide additional services that are not advertised. Central will learn about them through the connection/bonding process. Non-advertised services cannot be used to discover devices. Sometimes this is not an issue. You may have a custom device with a custom service, but in your app you may know that it also provides the Battery Service and other services.
 
+GAP also supports so-called Broadcast packets, which send out information without expecting to open a connection with anyone. iBeacon relies on Broadcast packets.
+
 ### GATT
 
 The Bluetooth LE protocol operates on multiple layers. GATT is the layer that defines services and characteristics and enables read/write/notify/indicate operations on them. In nRFgo Studio, GATT related things are defined in the tab “GATT Services”.
@@ -77,7 +79,7 @@ The Bluetooth LE protocol operates on multiple layers. GATT is the layer that de
 There are also lower layers of the specification, for example the L2CAP layer that handles connections. In most circumstances, you will not encounter BLE related acronyms other than GATT and GAP.
 
 ### Connection Characteristics
-When a peripheral trying to connect to a master, it will send out “connect” packets at regular intervals. Most BLE devices will not be connected most of the time, so the connection interval is an important determinant of battery life. In general, you can let this interval be longer than you might expect. If you switch from a very short connection interval to, say, a 1-second one, the consequence would be that it will take the central up to 1 second to connect. For most applications this is not a big deal.
+When a peripheral tries to connect to (look for) a master, it will send out “connect” packets at regular intervals. Most BLE devices will not be connected most of the time, so the connection interval is an important determinant of battery life. In general, you can let this interval be longer than you might expect. If you switch from a very short connection interval to, say, a 1-second one, the consequence would be that it will take the central up to 1 second to connect. For most applications this is not a big deal.
 
 It is easiest to use BLE without any security. BLE also defines various security schemes, that depend on what kind of user interface is connected to central or peripheral. For example, if the peripheral has a display that can display a pairing code, and the central has a way to enter that (this would be the case if central is a phone or computer), then a higher level of security can be achieved than if both central and peripheral have neither a display nor a keypad.
 
