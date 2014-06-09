@@ -6,9 +6,6 @@ If you’ve used other digital radios with a microcontroller, including older Bl
 
 ![Serial port wireless model vs. Bluetooth LE publish/subscribe wireless model](images/pipeVsbox.svg)
 
-
-[end of image]
-
 Instead of a pipe, think Bluetooth LE as a bunch of boxes. The boxes are characteristics, and they are bundled in services.  If you’re the sender, you just put the latest data in each box and don’t worry about whether the receiver’s read them or not. If you’re the receiver, you pair with the sender, then read the boxes you want. If a given characteristic is readable and writable, then the sender and receiver can both change it. 
 
 The key difference here is that Bluetooth LE data is exchanged asynchronously. You don’t wait for it to come down a pipe to you.  When you want it, you read it. If you’re sending data, you don’t bother to connect to a receiver, you just publish it and let receivers get it when they want it.
