@@ -27,11 +27,11 @@ PlayOnMac will run you through a setup wizard. PlayonMac requires XQuartz and wi
 
 9) Select “Install a non-listed program”
 
-a. ![Screenshot: Installing A Non-Listed Program]()
+a. ![Screenshot: Installing A Non-Listed Program](images/nRFGoStudioMac/install-non-listed.png)
 
-b. ![Screenshot: Installing A Non-Listed Program]()
+b. ![Screenshot: You'll get an alert ...](images/nRFGoStudioMac/please-read-this.png)
 
-c. ![Screenshot: Installing A Non-Listed Program]()
+c. ![Screenshot: Manual Installation](images/nRFGoStudioMac/step1.png)
 
 
 
