@@ -60,7 +60,7 @@ From the central’s point of view, there are 4 things it can do “to” a char
 * *Write*. Modify the value of the characteristic. Often used for things that are like commands, for example telling the peripheral to turn a motor on or off.
 * *Indicate* and *Notify*. Ask the peripheral to continuously send updated values of the characteristic, without the central having to constantly ask for it.
 
-The direction of “read” and “write” can get a little confusing when you look at things from the point of view of your Arduino connected to the peripheral, since one end’s read is the other end’s write. nRFgo Studio has helpful arrows indicating which direction data travels over the air:
+The direction of “read” and “write” can get a little confusing when you look at things from the point of view of your Arduino connected to the peripheral, since if one end writes, the other end reads. nRFgo Studio has helpful arrows indicating which direction data travels over the air:
 
 ### Advertising and GAP
 
@@ -70,13 +70,15 @@ Advertising packets have a limited size. You will only be able to fit a single 1
 
 You can provide additional services that are not advertised. Central will learn about them through the connection/bonding process. Non-advertised services cannot be used to discover devices. Sometimes this is not an issue. You may have a custom device with a custom service, but in your app you may know that it also provides the Battery Service and other services.
 
-GAP also supports so-called Broadcast packets, which send out information without expecting to open a connection with anyone. iBeacon relies on Broadcast packets.
+GAP also supports so-called Broadcast packets, which send out information without expecting to open a connection with anyone. Apple’s iBeacon technology relies on Broadcast packets.
 
 ### GATT
 
 The Bluetooth LE protocol operates on multiple layers. GATT is the layer that defines services and characteristics and enables read/write/notify/indicate operations on them. In nRFgo Studio, GATT related things are defined in the tab “GATT Services”.
 
 There are also lower layers of the specification, for example the L2CAP layer that handles connections. In most circumstances, you will not encounter BLE related acronyms other than GATT and GAP.
+
+When reading more about GATT, you may encounter GATT concepts of a “server” and “client”. These don’t always correspond to central and peripherals. In most cases, the peripheral is the GATT server (since it provides the services and characteristics), while the central is the GATT client.
 
 ### Connection Characteristics
 When a peripheral tries to connect to (look for) a master, it will send out “connect” packets at regular intervals. Most BLE devices will not be connected most of the time, so the connection interval is an important determinant of battery life. In general, you can let this interval be longer than you might expect. If you switch from a very short connection interval to, say, a 1-second one, the consequence would be that it will take the central up to 1 second to connect. For most applications this is not a big deal.
