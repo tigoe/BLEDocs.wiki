@@ -108,7 +108,9 @@ With an NDA and jumping through various hoops, it is feasible to setup gcc-based
 ### Types of boards
 In general, you will see the following types of BLE boards:
 
-*Just the radio*: These boards will typically have Nordic’s nRF8001 BLE chip, some radio circuitry, and a way to connect to your Arduino, sometimes including level shifting circuitry. It will have two pins for power (ground and 3.3V), and 5 or 6 additional pins that connect to your Arduino. Example: Adafruit’s Bluetooth LE board, Nordic’s nRF8001 development kit.
+*Just the radio*: These boards will typically have Nordic’s nRF8001 BLE chip, some radio circuitry, and a way to connect to your Arduino, sometimes including level shifting circuitry. It will have two pins for power (ground and 3.3V), and 5 or 6 additional pins that connect to your Arduino. Example: Adafruit’s Bluefruit LE board, Nordic’s nRF8001 development kit.
+
+![Bluefruit LE board by Adafruit](images/bluefruit-le.jpg)
 
 *Radio with microcontroller*: These boards will have a chip such as Nordic nRF51822 (ARM Cortex-M0 microcontroller) or TI CC2540 or CC2541 (8051 microcontroller). These are characterized by having a microcontroller built in that could run all your code, so you don’t even need an Arduino.
 
