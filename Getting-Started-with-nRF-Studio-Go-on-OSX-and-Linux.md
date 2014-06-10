@@ -14,7 +14,7 @@ PlayOnMac will run you through a setup wizard. PlayonMac requires XQuartz and wi
 
 
 ![Screenshot: Please Download XQuartz for me](images/nRFGoStudioMac/please-download-xquartz-for-me.png)
-![Screenshot: XQuartz Package](images/nRFGoStudioMac/xquartz-package.png)
+![Screenshot: XQuartz Package](images/nRFGoStudioMac/xquartz-pkg.png)
 ![Screenshot: XQuartz Installer](images/nRFGoStudioMac/xquartz-installer.png)
 ![Screenshot: XQuartz Log out and Log in](images/nRFGoStudioMac/xquartz-log-out.png)
 ![Screenshot: New Version of X11](images/nRFGoStudioMac/x11-update.png)
@@ -68,4 +68,3 @@ o. Name the shortcut ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make
 10. From the File menu, choose New -> nRF8001
 
 11. Click nRFGoStudio ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/click-nrfgostudio.png)
-
