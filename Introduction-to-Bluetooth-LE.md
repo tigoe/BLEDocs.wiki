@@ -2,7 +2,7 @@
 
 Bluetooth 4.0 includes both traditional Bluetooth, now labeled “Bluetooth Classic”, and the new Bluetooth Low Energy (Bluetooth LE, or BLE). BLE is optimized for low power use at low data rates, and was designed to operate from simple lithium coin cell batteries.
 
-If you’ve used other digital radios with a microcontroller, including older Bluetooth radios, you’re probably used to thinking about the radios as an asynchronous serial connection. Classic Bluetooth is like a pipe connecting your micro controller and the radio. Then your radio talks to a second radio, creating a wireless serial pipe between two computers.  Once the two computers are connected, the sending computer shoves bytes down the pipe at the receiver, and the receiver reads them, first in first out. That’s not how Bluetooth LE works.
+If you’ve used other digital radios with a microcontroller, including older Bluetooth radios, you’re probably used to thinking about the radios as an asynchronous serial connection. It's like a pipe connecting your micro controller and the radio. Then your radio talks to a second radio, creating a wireless serial pipe between two computers.  Once the two computers are connected, the sending computer shoves bytes down the pipe at the receiver, and the receiver reads them, first in first out. That’s not how Bluetooth LE works.
 
 ![Serial port wireless model vs. Bluetooth LE publish/subscribe wireless model](images/pipeVsbox.png)
 
