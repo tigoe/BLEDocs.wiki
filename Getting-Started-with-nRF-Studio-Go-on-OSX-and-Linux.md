@@ -1,5 +1,10 @@
 Nordic's tool for creating custom services on their radios is called nRFGoStudio. It runs only on Windows. Since none of us are Windows users, we had to get it to run on OSX or Linux. Sandeep got it running using PlayOnMac](http://www.playonmac.com/en/) using the following steps.
 
+Here's a screencapture of the whole process
+
+[![Screen Capture](images/nRFGoStudioMac/install-nRFGoStudio-desktop.m4v)](images/nRFGoStudioMac/install-nRFGoStudio-desktop.m4v)
+
+
 1. Download and install [PlayOnMac](http://www.playonmac.com/en/)
 2. Download [nRFGoStudio installer (32-bit) version 1.16.1](http://www.nordicsemi.com/chi/nordic/Products/nRFgo-Studio/nRFgo-Studio-Win32/22286).  Note that 1.17.0 crashed on OS X 10.9 as of 2014-06-09, so we used 1.6.1 for stability.
 3. Open PlayOnMac disk image and drag PlayOnMac to the Applications folder: 
