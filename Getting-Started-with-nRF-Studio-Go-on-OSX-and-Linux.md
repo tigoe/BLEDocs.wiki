@@ -1,70 +1,78 @@
+Nordic Studio's tool for creating custom services on their radios is called nRFGoStudio. It runs only on Windows. Since none of us are Windows users, we had to get it to run on OSX or Linux. Sandeep got it running using PlayOnMac](http://www.playonmac.com/en/) using the following steps.
+
 1. Download and install [PlayOnMac](http://www.playonmac.com/en/)
-2. Download [nRFGoStudio installer (32-bit) version 1.16.1](http://www.nordicsemi.com/chi/nordic/Products/nRFgo-Studio/nRFgo-Studio-Win32/22286).  Note that 1.17.0 crashed on OS X 10.9 as of 2014-06-09
-3. Open PlayOnMac disk image
-4. Drag PlayOnMac to Applications folder
-5. Eject the PlayOnMac DMGr
-6. Open PlayOnMac from /Applications
+2. Download [nRFGoStudio installer (32-bit) version 1.16.1](http://www.nordicsemi.com/chi/nordic/Products/nRFgo-Studio/nRFgo-Studio-Win32/22286).  Note that 1.17.0 crashed on OS X 10.9 as of 2014-06-09, so we used 1.6.1 for stability.
+3. Open PlayOnMac disk image and drag PlayOnMac to the Applications folder: 
 
-PlayOnMac will run you through a setup wizard. PlayonMac requires XQuartz and will download and install if necessary. 
+![Screenshot: PlayOnMac disk image](images/nRFGoStudioMac/step1.png)
 
-7. Double click XQuartz.pkg to install.
-8. XQuartz will install X11 if necessary. My machine installed XQuartz and then updated XQuartz, so there’s a lot of clicking Next or OK.  After installing XQuartz, I re-ran the PlayonMac installer and it installed the Microsoft fonts.
+5. Eject the PlayOnMac disk image. 
+6. Open PlayOnMac from the Applications folder. PlayOnMac will run you through a setup wizard:
 
-![Screenshot: PlayOnMac First Use](images/nRFGoStudioMac/playonmac-first-use.png)
+![Screenshot: PlayOnMac first use](images/nRFGoStudioMac/step2.png)
 
+PlayOnMac requires a number of extra elements, including Microsoft fonts, XQuartz, and X11, if they're not already installed on your system. When it asks you to install those elements, let it do so, and it'll do it automatically. You'll have to agree to the end user license agreements for the fonts, XQuartz, and X11 as you go.
 
-![Screenshot: Please Download XQuartz for me](images/nRFGoStudioMac/please-download-xquartz-for-me.png)
-![Screenshot: XQuartz Package](images/nRFGoStudioMac/xquartz-pkg.png)
-![Screenshot: XQuartz Installer](images/nRFGoStudioMac/xquartz-installer.png)
-![Screenshot: XQuartz Log out and Log in](images/nRFGoStudioMac/xquartz-log-out.png)
-![Screenshot: New Version of X11](images/nRFGoStudioMac/x11-update.png)
+![Screenshot: PlayOnMac installing Microsoft fonts](images/nRFGoStudioMac/step3.png)
 
-![Screenshot: XQuartz installed](images/nRFGoStudioMac/xquartz-installed.png)
+7. When all the dependencies are installed, you'll get to the main PlayOnMac screen:
 
-![Screenshot: Installing Microsoft Fonts](images/nRFGoStudioMac/microsoft-fonts.png)
+![Screenshot: PlayOnMac main screen](images/nRFGoStudioMac/step4.png)
 
-![Screenshot: PlayOnMac Main Window. Click "Install a Program"](images/nRFGoStudioMac/install.png)
+ 8. Now you're going to install nRFGoStudio under PlayOnMac. Click on Install and you'll get the PlayOnMac Install Menu:
 
-9. Select “Install a non-listed program”
+![Screenshot: PlayOnMac install menu](images/nRFGoStudioMac/step5.png)
 
-a. ![Screenshot: Installing A Non-Listed Program](images/nRFGoStudioMac/install-non-listed.png)
+9. Click on Install a non-listed program. PlayOnMac will instruct you to leave the default location, and to not tick the checkbox 'Run the program' if asked. Click OK to that. Next you'll get the Manual Install wizard:
 
-b. ![Screenshot: You'll get an alert ...](images/nRFGoStudioMac/please-read-this.png)
+![Screenshot: PlayOnMac manual install wizard](images/nRFGoStudioMac/step6.png)
 
-c. The Manual Installation Wizard will open ![Screenshot: Manual Installation](images/nRFGoStudioMac/step1.png)
+10. Click next, and you'll get asked to either Install a program in a new virtual drive, or to Edit or update an existing application. Choose the former: 
 
-d. Select "Install a program in a new virtual drive" ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/install-new-virtual-drive.png)
+![Screenshot: Install a program in a new virtual drive](images/nRFGoStudioMac/step7.png)
 
-e. You can leave all the options unchecked and click Next. ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/unselect-all.png)
+11. Then you'll be asked to name your virtual drive. We're calling ours nRFGoStudio, but you can call yours anything you want.
 
-f. Click the Browse button and browse to your nrf Go studio installer (likely named nrfgostudio_win-32_1.16.1_installer.msi) ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/browse-and-select.png)
+![Screenshot: Name your new virtual drive](images/nRFGoStudioMac/step8.png)
 
-![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/selected.png)
+12. When you're asked "What would you like to do before installation?", leave all options unclicked and click Next:
 
+![Screenshot: Before installation](images/nRFGoStudioMac/step9.png)
 
-g. Agree to the end user license agreement ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/eula.png)
+13. PlayOnMac will now make a new virtual drive. When it's done, it'll ask you to pick a file to run. Click Browse, and you'll get a file browser. Browse to the nRFGo installer (probably in your Downloads folder) and select it. Then click Next:
 
+![Screenshot: Browse for the file to run...](images/nRFGoStudioMac/step10a.png)
 
-h. Select Typical
-![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/select-typical.png)
+![Screenshot: ...And select the nRFGoStudio installer.](images/nRFGoStudioMac/step10b.png)
 
-i. Install
-![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/step12.png)
+14. This will open up the nRFGoStudio Installer. Confirm that you want to install it, and agree to the end user license agreement:
 
-j. Install the CDC driver ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/install-cdc.png)
+![Screenshot: Confirm installation of nRFGoStudio.](images/nRFGoStudioMac/step11.png)
 
-k. Agree to another EULA ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-eula.png)
+15. When you're asked to choose the setup type, pick Typical, then click Begin. 
 
-l. You can use the default install location ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-location.png)
-
-m. Finally, the install begins ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/cdc-installs.png)
-
-n. Choose the program in PlayOnMac that you want to create a shortcut for. This will show up on your Desktop ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make-shortcut.png)
+![Screenshot: Choose a typical install of nRFGoStudio.](images/nRFGoStudioMac/step12.png)
 
 
-o. Name the shortcut ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/make-shortcut-name.png)
+16. You'll also need to install the JLink OB CDC Driver package to install virtual serial ports for PlayOnMac. Let the installer run and agree to the end user license agreement:
+
+![Screenshot: Install JLink CDC driver](images/nRFGoStudioMac/step13.png)
+
+17. When asked for the install location, you can go with the default. After that, click Install and the CDC drivers will be installed. 
 
 
-10. From the File menu, choose New -> nRF8001
+![Screenshot: CDC drivers installed](images/nRFGoStudioMac/step14.png)
 
-11. Click nRFGoStudio ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/click-nrfgostudio.png)
+18. Next, PlayOnMac will ask if you want to make a shortcut. Choose nRFGoStudio.exe and click Next. This will create a shortcut to launch nRFGoStudio on your Desktop, so give it any name you want, or stick with the default, nRFGoStudio:
+
+![Screenshot: Make a shortcut](images/nRFGoStudioMac/step15.png)
+
+19. Finally, choose I Don't Want To Make Another Shortcut and click Next:
+
+![Screenshot: CDC drivers installed](images/nRFGoStudioMac/step16.png)
+
+20. You'll get the main PlayOnMac screen, with nRFGoStudio as an item you can launch.  Now you're ready to launch nRFGoStudio to make some custom Bluetooth LE services.
+
+
+![Screenshot: nRFGoStudio installed!](images/nRFGoStudioMac/step17.png)
+
