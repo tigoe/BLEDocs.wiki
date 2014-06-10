@@ -2,13 +2,22 @@
 
 Bluetooth 4.0 includes both traditional Bluetooth, now labeled “Bluetooth Classic”, and the new Bluetooth Low Energy (Bluetooth LE, or BLE). BLE is optimized for low power use at low data rates, and was designed to operate from simple lithium coin cell batteries.
 
-If you’ve used other digital radios with a microcontroller, including older Bluetooth radios, you’re probably used to thinking about the radios as an asynchronous serial connection. It's like a pipe connecting your micro controller and the radio. Then your radio talks to a second radio, creating a wireless serial pipe between two computers.  Once the two computers are connected, the sending computer shoves bytes down the pipe at the receiver, and the receiver reads them, first in first out. That’s not how Bluetooth LE works.
+If you’ve used other digital radios with a microcontroller, including classic Bluetooth radios, you’re probably used to thinking about the radios as an asynchronous serial connection. It works similar to a phone call between two phones - once you establish a connection, each person talks as the other listens and vice versa. They stay connected, even if neither person is saying anything until they hang up and the call is ended.  
 
-![Serial port wireless model vs. Bluetooth LE publish/subscribe wireless model](images/pipeVsbox.png)
+But that’s not how Bluetooth LE works.
 
-Instead of a pipe, think Bluetooth LE as a bunch of boxes. The boxes are characteristics, and they are bundled in services.  If you’re the sender, you just put the latest data in each box and don’t worry about whether the receiver’s read them or not. If you’re the receiver, you pair with the sender, then read the boxes you want. If a given characteristic is readable and writable, then the sender and receiver can both change it.
+Instead of communicating one on one like a phone, a Bluetooth LE radio acts like a community  bulletin board and the computers that connect to it are like community members that read it. Each radio acts as either the bulletin board or the reader. If your radio is a bulletin board, called a *peripheral device* in Bluetooth LE parlance, it posts data for all radios in the community to see. If your radio is a reader, called a *central device* in Blueooth LE terms, it reads from any of the bulletin boards (peripheral devices) that have information about which it cares. The bulletin board radios are referred to as "peripherals" or "servers" because they contain the information that reader radios ask for. The reader radios are called "central" or "client," because they collect the information available. 
 
-The key difference here is that Bluetooth LE data is exchanged asynchronously. You don’t wait for it to come down a pipe to you.  When you want it, you read it. If you’re sending data, you don’t bother to connect to a receiver, you just publish it and let receivers get it when they want it.
+[ BULLETIN BOARD IMAGE]
+
+![Think of a Bluetooth LE peripheral device as a bulletin board and central devices as viewers of the board](images/ble-bulletin-board-model.png)
+
+Think of a Bluetooth LE peripheral device as a bulletin board and central devices as viewers of the board. Central devices view the services, get the data, then move on. Each transaction is quick (a few milliseconds), so multiple central devices can get data from one peripheral 
+
+
+The information presented by a peripheral is bundled as *services* which contain data in containers called *characteristics*. You can think of services as the notices on a bulletin board, and characteristics as the individual paragraphs of those notices. If you’re a peripheral device, you just update each service characteristic with the latest data and don’t worry about whether the central devices read them or not. If you’re a central device, you pair with the peripheral, then read the boxes you want. If a given characteristic is readable and writable, then the peripheral and central can both change it.
+
+The key difference here is that Bluetooth LE data is exchanged *asynchronously*. You don’t wait for it to come down to you.  When you want it, you read it. If you’re sending data, you don’t bother to pair, you just publish it and let receivers get it when they want it. This makes Bluetooth LE devices low energy because the radios are only on when the peripheral is advertising its services, or when a central device is reading from it. In contrast to this, a dedicated serial radio is on all the time, whether data's being transmitted or not. 
 
 ## So how do I know when to read a characteristic?
 
