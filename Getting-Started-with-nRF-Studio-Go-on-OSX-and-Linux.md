@@ -45,9 +45,11 @@ f. Click the Browse button and browse to your nrf Go studio installer (likely na
 g. Agree to the end user license agreement ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/eula.png)
 
 
-h. Select Typical ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/select-typical.png)
+h. Select Typical
+![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/select-typical.png)
 
-i. Install ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/step12.png)
+i. Install
+![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/step12.png)
 
 j. Install the CDC driver ![Screenshot: PlayOnMac Wizard ](images/nRFGoStudioMac/install-cdc.png)
 
