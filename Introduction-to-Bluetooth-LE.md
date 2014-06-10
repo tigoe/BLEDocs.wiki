@@ -6,7 +6,7 @@ If you’ve used other digital radios with a microcontroller, including classic 
 
 But that’s not how Bluetooth LE works.
 
-Instead of communicating one on one like a phone, a Bluetooth LE radio acts like a community  bulletin board and the computers that connect to it are like community members that read it. Each radio acts as either the bulletin board or the reader. If your radio is a bulletin board, called a *peripheral device* in Bluetooth LE parlance, it posts data for all radios in the community to see. If your radio is a reader, called a *central device* in Blueooth LE terms, it reads from any of the bulletin boards (peripheral devices) that have information about which it cares. The bulletin board radios are referred to as "peripherals" or "servers" because they contain the information that reader radios ask for. The reader radios are called "central" or "client," because they collect the information available. 
+Instead of communicating one-on-one like a phone, a Bluetooth LE radio acts like a community bulletin board. The computers that connect to it are like community members that read it. Each radio acts as either the bulletin board or the reader. If your radio is a bulletin board (called a *peripheral device* in Bluetooth LE parlance) it posts data for all radios in the community to see. If your radio is a reader (called a *central device* in Blueooth LE terms) it reads from any of the bulletin boards (peripheral devices) that have information about which it cares. The bulletin board radios are referred to as "peripherals" or "servers" because they contain the information that reader radios ask for. The reader radios are called "central" or "client," because they collect the information available. 	
 
 ![Think of a Bluetooth LE peripheral device as a bulletin board and central devices as viewers of the board](images/ble-bulletin-board-model.png)
 
@@ -22,6 +22,12 @@ The key difference here is that Bluetooth LE data is exchanged *asynchronously*.
 You could use a timer to periodically read a characteristic, for example 5 times a second. However, this would waste battery life if the data has not actually changed.
 
 The Bluetooth LE specification includes a mechanism known as *notify* that lets you know when data’s changed. When notify on a characteristic is enabled and the sender writes to it, the new value is automatically sent to the receiver, without the receiver explicitly issuing a “read” command. This is commonly used for streaming data such as accelerometer or other sensor readings. There’s a variation on this spec called *indicate* which works similarly, but in the indicate specification, the reader sends an acknowledgement of the pushed data.
+
+## And how do I know when to read a characteristic?
+
+Your peripheral should update characteristics when there's a significant change to them. For example, when a switch changes from off to on, update it.  When an analog sensor changes by a significant amount, update it.
+
+You could use a timer to periodically read a characteristic, for example 5 times a second. However, this would waste battery life if the data has not actually changed.
 
 ## But I Really Want A Serial Port!
 
