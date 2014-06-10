@@ -2,7 +2,7 @@ Nordic's tool for creating custom services on their radios is called nRFGoStudio
 
 Here's a screencapture of the whole process
 
-[![Screen Capture](images/nRFGoStudioMac/install-nRFGoStudio-desktop.m4v)](images/nRFGoStudioMac/install-nRFGoStudio-desktop.m4v)
+[![Screen Capture](images/nRFGoStudioMac/videoPlay.png)](images/nRFGoStudioMac/install-nRFGoStudio-desktop.m4v)
 
 
 1. Download and install [PlayOnMac](http://www.playonmac.com/en/)
