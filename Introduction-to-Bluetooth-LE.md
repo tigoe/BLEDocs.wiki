@@ -8,11 +8,9 @@ But that’s not how Bluetooth LE works.
 
 Instead of communicating one on one like a phone, a Bluetooth LE radio acts like a community  bulletin board and the computers that connect to it are like community members that read it. Each radio acts as either the bulletin board or the reader. If your radio is a bulletin board, called a *peripheral device* in Bluetooth LE parlance, it posts data for all radios in the community to see. If your radio is a reader, called a *central device* in Blueooth LE terms, it reads from any of the bulletin boards (peripheral devices) that have information about which it cares. The bulletin board radios are referred to as "peripherals" or "servers" because they contain the information that reader radios ask for. The reader radios are called "central" or "client," because they collect the information available. 
 
-[ BULLETIN BOARD IMAGE]
-
 ![Think of a Bluetooth LE peripheral device as a bulletin board and central devices as viewers of the board](images/ble-bulletin-board-model.png)
 
-Think of a Bluetooth LE peripheral device as a bulletin board and central devices as viewers of the board. Central devices view the services, get the data, then move on. Each transaction is quick (a few milliseconds), so multiple central devices can get data from one peripheral 
+*Think of a Bluetooth LE peripheral device as a bulletin board and central devices as viewers of the board. Central devices view the services, get the data, then move on. Each transaction is quick (a few milliseconds), so multiple central devices can get data from one peripheral.*
 
 
 The information presented by a peripheral is bundled as *services* which contain data in containers called *characteristics*. You can think of services as the notices on a bulletin board, and characteristics as the individual paragraphs of those notices. If you’re a peripheral device, you just update each service characteristic with the latest data and don’t worry about whether the central devices read them or not. If you’re a central device, you pair with the peripheral, then read the boxes you want. If a given characteristic is readable and writable, then the peripheral and central can both change it.
