@@ -1,4 +1,4 @@
-Nordic Studio's tool for creating custom services on their radios is called nRFGoStudio. It runs only on Windows. Since none of us are Windows users, we had to get it to run on OSX or Linux. Sandeep got it running using PlayOnMac](http://www.playonmac.com/en/) using the following steps.
+Nordic's tool for creating custom services on their radios is called nRFGoStudio. It runs only on Windows. Since none of us are Windows users, we had to get it to run on OSX or Linux. Sandeep got it running using PlayOnMac](http://www.playonmac.com/en/) using the following steps.
 
 1. Download and install [PlayOnMac](http://www.playonmac.com/en/)
 2. Download [nRFGoStudio installer (32-bit) version 1.16.1](http://www.nordicsemi.com/chi/nordic/Products/nRFgo-Studio/nRFgo-Studio-Win32/22286).  Note that 1.17.0 crashed on OS X 10.9 as of 2014-06-09, so we used 1.6.1 for stability.
@@ -6,71 +6,36 @@ Nordic Studio's tool for creating custom services on their radios is called nRFG
 ![Screenshot: PlayOnMac disk image](images/nRFGoStudioMac/step1.png)
 5. Eject the PlayOnMac disk image. 
 6. Open PlayOnMac from the Applications folder. PlayOnMac will run you through a setup wizard:
-
 ![Screenshot: PlayOnMac first use](images/nRFGoStudioMac/step2.png)
-
 PlayOnMac requires a number of extra elements, including Microsoft fonts, XQuartz, and X11, if they're not already installed on your system. When it asks you to install those elements, let it do so, and it'll do it automatically. You'll have to agree to the end user license agreements for the fonts, XQuartz, and X11 as you go.
-
 ![Screenshot: PlayOnMac installing Microsoft fonts](images/nRFGoStudioMac/step3.png)
-
 7. When all the dependencies are installed, you'll get to the main PlayOnMac screen:
-
 ![Screenshot: PlayOnMac main screen](images/nRFGoStudioMac/step4.png)
-
- 8. Now you're going to install nRFGoStudio under PlayOnMac. Click on Install and you'll get the PlayOnMac Install Menu:
-
+8. Now you're going to install nRFGoStudio under PlayOnMac. Click on Install and you'll get the PlayOnMac Install Menu:
 ![Screenshot: PlayOnMac install menu](images/nRFGoStudioMac/step5.png)
-
 9. Click on Install a non-listed program. PlayOnMac will instruct you to leave the default location, and to not tick the checkbox 'Run the program' if asked. Click OK to that. Next you'll get the Manual Install wizard:
-
 ![Screenshot: PlayOnMac manual install wizard](images/nRFGoStudioMac/step6.png)
-
 10. Click next, and you'll get asked to either Install a program in a new virtual drive, or to Edit or update an existing application. Choose the former: 
-
 ![Screenshot: Install a program in a new virtual drive](images/nRFGoStudioMac/step7.png)
-
 11. Then you'll be asked to name your virtual drive. We're calling ours nRFGoStudio, but you can call yours anything you want.
-
 ![Screenshot: Name your new virtual drive](images/nRFGoStudioMac/step8.png)
-
 12. When you're asked "What would you like to do before installation?", leave all options unclicked and click Next:
-
 ![Screenshot: Before installation](images/nRFGoStudioMac/step9.png)
-
 13. PlayOnMac will now make a new virtual drive. When it's done, it'll ask you to pick a file to run. Click Browse, and you'll get a file browser. Browse to the nRFGo installer (probably in your Downloads folder) and select it. Then click Next:
-
 ![Screenshot: Browse for the file to run...](images/nRFGoStudioMac/step10a.png)
-
 ![Screenshot: ...And select the nRFGoStudio installer.](images/nRFGoStudioMac/step10b.png)
-
 14. This will open up the nRFGoStudio Installer. Confirm that you want to install it, and agree to the end user license agreement:
-
 ![Screenshot: Confirm installation of nRFGoStudio.](images/nRFGoStudioMac/step11.png)
-
 15. When you're asked to choose the setup type, pick Typical, then click Begin. 
-
 ![Screenshot: Choose a typical install of nRFGoStudio.](images/nRFGoStudioMac/step12.png)
-
-
 16. You'll also need to install the JLink OB CDC Driver package to install virtual serial ports for PlayOnMac. Let the installer run and agree to the end user license agreement:
-
 ![Screenshot: Install JLink CDC driver](images/nRFGoStudioMac/step13.png)
-
 17. When asked for the install location, you can go with the default. After that, click Install and the CDC drivers will be installed. 
-
-
 ![Screenshot: CDC drivers installed](images/nRFGoStudioMac/step14.png)
-
 18. Next, PlayOnMac will ask if you want to make a shortcut. Choose nRFGoStudio.exe and click Next. This will create a shortcut to launch nRFGoStudio on your Desktop, so give it any name you want, or stick with the default, nRFGoStudio:
-
 ![Screenshot: Make a shortcut](images/nRFGoStudioMac/step15.png)
-
 19. Finally, choose I Don't Want To Make Another Shortcut and click Next:
-
 ![Screenshot: CDC drivers installed](images/nRFGoStudioMac/step16.png)
-
 20. You'll get the main PlayOnMac screen, with nRFGoStudio as an item you can launch.  Now you're ready to launch nRFGoStudio to make some custom Bluetooth LE services.
-
-
 ![Screenshot: nRFGoStudio installed!](images/nRFGoStudioMac/step17.png)
 
