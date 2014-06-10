@@ -40,3 +40,9 @@ The intended audience for this is the casual programmer. We're assuming you've h
  * Sandeep's [node.js library for sensorTag](https://github.com/sandeepmistry/node-sensortag)
 * DeviceFactory [DF1](http://devicefactory.com/df1/)
 * DeviceFactory [device catalog](https://github.com/devicefactory/share/blob/master/docs/ble_product_catalog.md)
+* Guides for nRF Studio Go
+* Guides for BGScript
+ * http://tlfabian.blogspot.com/2013/05/programming-bluegiga-ble112-bluetooth.html
+ * http://blog.bluetooth-smart.com/2012/09/16/programming-the-ble112-using-bgscript/
+ * http://edisontus.blogspot.com/2014/01/getting-started-with-development.html
+
