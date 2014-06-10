@@ -23,7 +23,7 @@ You could use a timer to periodically read a characteristic, for example 5 times
 
 The Bluetooth LE specification includes a mechanism known as *notify* that lets you know when data’s changed. When notify on a characteristic is enabled and the sender writes to it, the new value is automatically sent to the receiver, without the receiver explicitly issuing a “read” command. This is commonly used for streaming data such as accelerometer or other sensor readings. There’s a variation on this spec called *indicate* which works similarly, but in the indicate specification, the reader sends an acknowledgement of the pushed data.
 
-## And how do I know when to read a characteristic?
+## And how do I know when to update a characteristic?
 
 Your peripheral should update characteristics when there's a significant change to them. For example, when a switch changes from off to on, update it.  When an analog sensor changes by a significant amount, update it.
 
