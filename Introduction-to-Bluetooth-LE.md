@@ -12,11 +12,13 @@ The key difference here is that Bluetooth LE data is exchanged asynchronously. Y
 
 ## So how do I know when to read a characteristic?
 
-The Bluetooth LE specification includes a mechanism known as *notify* that lets you know when data’s changed. When you write a notify characteristic, the characteristic is automatically sent to the receiver, without the receiver explicitly issuing a “read” command. This is commonly used for streaming data such as accelerometer or other sensor readings. There’s a variation on this spec called *indicate* which works similarly, but in the indicate specification, the reader sends an acknowledgement of the pushed data.
+You could use a timer to periodically read a characteristic, for example 5 times a second. However, this would waste battery life if the data has not actually changed.
+
+The Bluetooth LE specification includes a mechanism known as *notify* that lets you know when data’s changed. When notify on a characteristic is enabled and the sender writes to it, the new value is automatically sent to the receiver, without the receiver explicitly issuing a “read” command. This is commonly used for streaming data such as accelerometer or other sensor readings. There’s a variation on this spec called *indicate* which works similarly, but in the indicate specification, the reader sends an acknowledgement of the pushed data.
 
 ## But I Really Want A Serial Port!
 
-Sorry, Bluetooth LE doesn’t really include a serial port service. And once you get used to the publish and subscribe model, you probably won’t miss it. If you really have to make something like a serial port, you could do it by writing an interface that wraps a notify characteristic in a byte buffer to “look like” a serial port. But that’s more trouble than it’s worth. You would have to think about situations where bytes arrive out-of-order or there are missing bytes in the stream and handle them in a way that would not surprise users of serial ports.
+Sorry, Bluetooth LE doesn’t really include a serial port service. And once you get used to the publish and subscribe model, you probably won’t miss it. If you really have to make something like a serial port, you could do it by writing an interface that wraps a notify characteristic in a byte buffer to “look like” a serial port. But that’s more trouble than it’s worth. You would also have to think about situations where bytes arrive out-of-order or there are missing bytes in the stream and handle them in a way that would not surprise users of serial ports.
 
 Think about it this way: for most serial port applications, you either use a standard data packet that ends with a particular set of bytes (e.g. carriage return and newline), or you use a handshaking approach, in which the receiver sends a request for new data, then polls while the sender sends a single packet. Either way, you’re effectively creating what the Bluetooth LE specification gives you. So let go of your serial port and embrace the publish and subscribe model.
 
