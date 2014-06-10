@@ -6,7 +6,7 @@ If you’ve used other digital radios with a microcontroller, including older Bl
 
 ![Serial port wireless model vs. Bluetooth LE publish/subscribe wireless model](images/pipeVsbox.png)
 
-Instead of a pipe, think Bluetooth LE as a bunch of boxes. The boxes are characteristics, and they are bundled in services.  If you’re the sender, you just put the latest data in each box and don’t worry about whether the receiver’s read them or not. If you’re the receiver, you pair with the sender, then read the boxes you want. If a given characteristic is readable and writable, then the sender and receiver can both change it. 
+Instead of a pipe, think Bluetooth LE as a bunch of boxes. The boxes are characteristics, and they are bundled in services.  If you’re the sender, you just put the latest data in each box and don’t worry about whether the receiver’s read them or not. If you’re the receiver, you pair with the sender, then read the boxes you want. If a given characteristic is readable and writable, then the sender and receiver can both change it.
 
 The key difference here is that Bluetooth LE data is exchanged asynchronously. You don’t wait for it to come down a pipe to you.  When you want it, you read it. If you’re sending data, you don’t bother to connect to a receiver, you just publish it and let receivers get it when they want it.
 
@@ -22,11 +22,13 @@ Sorry, Bluetooth LE doesn’t really include a serial port service. And once you
 
 Think about it this way: for most serial port applications, you either use a standard data packet that ends with a particular set of bytes (e.g. carriage return and newline), or you use a handshaking approach, in which the receiver sends a request for new data, then polls while the sender sends a single packet. Either way, you’re effectively creating what the Bluetooth LE specification gives you. So let go of your serial port and embrace the publish and subscribe model.
 
+_Note:_ There are a number of boards including the [RedBearLab BLE mini](http://redbearlab.com/blemini/) and the [Adafruit Bluefruit LE](http://www.adafruit.com/products/1697) that do implement UART services. However by using them in this manner you're negating the low energy part of Bluetooth LE as the radios will be constantly "on" all the time. Alternatively by implementing custom services you can heavily reduce the power consumption of both boards. Examples of implementing custom services using the Adafruit Bluefruit LE board, [[nRF Go|Getting-Started-with-nRF-Studio-Go-on-OSX-and-Linux]], and an Arduino can be found in the [Github repository](https://github.com/tigoe/BLEDocs/tree/master/examples/nrf8001).
+
 ## Central and Peripheral devices
 
-Bluetooth devices are divided into two groups, *central* devices and *peripheral* devices. Central devices are clients. They read and write data from peripheral devices. Peripheral devices are servers. They provide data from sensors as readable characteristics, and provide read/writable characteristics to control actuators like motors, lights, and so forth. 
+Bluetooth devices are divided into two groups, *central* devices and *peripheral* devices. Central devices are clients. They read and write data from peripheral devices. Peripheral devices are servers. They provide data from sensors as readable characteristics, and provide read/writable characteristics to control actuators like motors, lights, and so forth.
 
-A device can theoretically be both central and peripheral, though in practice it depends on the radio and the software API. For example, the Nordic nRF8001  radio only be  peripheral. The Nordic nRF51822 can be either central or peripheral. Apple’s iOS can be a central or peripheral at the same time, but Android devices as of 4.4 cannot be. 
+A device can theoretically be both central and peripheral, though in practice it depends on the radio and the software API. For example, the Nordic nRF8001  radio only be  peripheral. The Nordic nRF51822 can be either central or peripheral. Apple’s iOS can be a central or peripheral at the same time, but Android devices as of 4.4 cannot be.
 
 ## Services and characteristics
 ### Services, characteristics, UUID
@@ -38,7 +40,7 @@ Below, we use another example of a custom service with two characteristics: Moto
 
 Services are identified by unique numbers known as UUIDs. You know about UUIDs from other contexts. Standard services have a 16-bit UUID and custom services have a 128-bit UUID.
 
-With an understanding that Bluetooth LE is made up of services and characteristics, you might think you can just define services and characteristics on the fly, and populate your characteristics with values. But you would be disappointed when you try to do it.  In fact, your ability to define services and characteristics depends on the radio you’re using and its firmware. Most radios on the market today have their services and characteristics set in the firmware of the radio, and can only be changed with the manufacturer’s preferred toolchain. You won’t be making up services and characteristics willy-nilly in Arduino, Processing, or JavaScript, for example. The radio you choose might depend on how configurable its services are. 
+With an understanding that Bluetooth LE is made up of services and characteristics, you might think you can just define services and characteristics on the fly, and populate your characteristics with values. But you would be disappointed when you try to do it.  In fact, your ability to define services and characteristics depends on the radio you’re using and its firmware. Most radios on the market today have their services and characteristics set in the firmware of the radio, and can only be changed with the manufacturer’s preferred toolchain. You won’t be making up services and characteristics willy-nilly in Arduino, Processing, or JavaScript, for example. The radio you choose might depend on how configurable its services are.
 
 In order to write custom services and characteristics, you’ll need the toolchain to customize the firmware for the radio you’re working with. Below you’ll find a list of various radios and their toolchains. Note that some of them are Windows-only, and some require workarounds to work cross-platform.
 ### Service design patterns
@@ -135,10 +137,10 @@ The Serial Peripheral Interface, or SPI, is the way that nRF8001 and most other 
 If you have other SPI devices, it may be possible to share the MOSI, MISO and SCK pins with the other devices, and have a separate SS pin for the other devices. Sharing the SPI lines is easiest to do when all the devices run the same SPI mode. nRF8001 uses SPI mode 0, which is fairly common, but it has the least significant bit of each byte first, which is uncommon.
 
 #### Texas Instruments CC254x
-CC2540 was arguably the first BLE SoC on the market. They contain 8 bit 8051 core with bluetooth radio. It contains various useful peripherals, and supports upto 256kbytes of flash with 16kbytes of ram. There are two popular development kits available from TI that uses CC2540/1. 
+CC2540 was arguably the first BLE SoC on the market. They contain 8 bit 8051 core with bluetooth radio. It contains various useful peripherals, and supports upto 256kbytes of flash with 16kbytes of ram. There are two popular development kits available from TI that uses CC2540/1.
 1) http://www.ti.com/tool/cc2540keyfob-rd
 2) http://www.ti.com/tool/cc2541dk-sensor
-These development kits are useful to understand the concepts of BLE within the constraints of the devkit hardware. However, creating a customized firmware for these devices is challenging endeavor without IAR toolchain. 
+These development kits are useful to understand the concepts of BLE within the constraints of the devkit hardware. However, creating a customized firmware for these devices is challenging endeavor without IAR toolchain.
 
 #### Nordic nRF8001
 Beware that the nRF8001 operates at voltages between 1.8V and 3.6V, and will not work properly with a regular Arduino. Adafruit’s Bluefruit board and their Bluetooth LE breakout board have the level shifters necessary to get the correct voltages.
