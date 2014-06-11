@@ -21,6 +21,7 @@ The intended audience for this is the casual programmer. We're assuming you've h
 
 #Getting Started Guides
 * [An overview of Bluetooth LE](Introduction-to-Bluetooth-LE)
+* [Software and Hardware Guide](Software-and-Hardware)
 * Adafruit's [Introduction to Bluetooth LE](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)
 
 
