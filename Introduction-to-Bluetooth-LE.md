@@ -4,14 +4,14 @@ Bluetooth 4.0 includes both traditional Bluetooth, now labeled “Bluetooth Clas
 
 If you’ve used other digital radios with a microcontroller, including classic Bluetooth radios, you’re probably used to thinking about the radios as an asynchronous serial connection. It works similar to a phone call between two phones - once you establish a connection, each person talks as the other listens and vice versa. They stay connected, even if neither person is saying anything until they hang up and the call is ended.  
 
-![Serial radio devices communicate using point-to-point, dedicated sessions, like a telephone call](images/radio-telephone-model.png "Serial radio devices communicate using point-to-point, dedicated sessions, like a telephone call")
+![Serial radio devices communicate using point-to-point, dedicated sessions, like a telephone call](images/radio-telephone-model.png)
+*Serial radio devices communicate using point-to-point, dedicated sessions, like a telephone call.*
 
 But that’s not how Bluetooth LE works.
 
 Instead of communicating one-on-one like a phone, a Bluetooth LE radio acts like a community bulletin board. The computers that connect to it are like community members that read it. Each radio acts as either the bulletin board or the reader. If your radio is a bulletin board (called a *peripheral device* in Bluetooth LE parlance) it posts data for all radios in the community to see. If your radio is a reader (called a *central device* in Blueooth LE terms) it reads from any of the bulletin boards (peripheral devices) that have information about which it cares. The bulletin board radios are referred to as "peripherals" or "servers" because they contain the information that reader radios ask for. The reader radios are called "central" or "client," because they collect the information available. 	
 
 ![Think of a Bluetooth LE peripheral device as a bulletin board and central devices as viewers of the board](images/ble-bulletin-board-model.png)
-
 *Think of a Bluetooth LE peripheral device as a bulletin board and central devices as viewers of the board. Central devices view the services, get the data, then move on. Each transaction is quick (a few milliseconds), so multiple central devices can get data from one peripheral.*
 
 
