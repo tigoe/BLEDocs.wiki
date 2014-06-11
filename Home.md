@@ -1,28 +1,29 @@
 # Introduction
 
-There are a couple goals to this Doc-a-thon.
-
-The first is to gather, or write, as much documentation as we can about the various Bluetooth LE devices we've collectively tried out or used regularly.
-
-The second is to write some best practices on how to write an API for a Bluetooth LE device.
+This repository comes from a two-day working session in which we documented as much as we knew about Bluetooth LE now (June 2014). The participants were Tom Igoe, Don Coleman, Alasdair Allan, Sandeep Mistry, JB Kim, Guan Yang, Natasha Dzurny, Jeff Feddersen (videographer) and others. Our goal was to provide a good general overview of Bluetooth LE, and to explain a bit about how to make custom Bluetooth LE devices. The best place to start is the [An overview of Bluetooth LE](Introduction-to-Bluetooth-LE).
 
 The intended audience for this is the casual programmer. We're assuming you've had an introduction to programming, most likely in something like [Arduino](http://www.arduino.cc),[Processing](http://www.processing.org),[PhoneGap](http://www.phonegap.com), or [node.js](http://www.nodejs.org). We assume you know basically what Bluetooth LE is, and that it's different from Bluetooth 2.0. We don't assume you're a professional programmer, and we'll do what we can to give you introductions to concepts you may not be familiar with as we go.
-
-#To Do
-* Write/find a good short overview of BLE vs BL2.0
-* Getting Started page for each board/library
-* Al: finish overview of the different BLE boards and products
-* Full walkthrough of creating a custom service in nRFGoStudio
-* Installing BGScript and CC Debugger on Mac?
-* Full walkthrough of doing same in BGScript
-* Tackle the phoneGap Plugin
-
-* Sandeep: write a guide to getting NrfGoStudio working on the Mac
 
 #Getting Started Guides
 * [An overview of Bluetooth LE](Introduction-to-Bluetooth-LE)
 * [Software and Hardware Guide](Software-and-Hardware)
 * Adafruit's [Introduction to Bluetooth LE](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)
+
+# Video Explanations
+Shot by Jeff with Tom and Don talking
+* [Overview](https://vimeo.com/97924680)
+* [Services](https://vimeo.com/97926772)
+* [Devices](https://vimeo.com/97927252)
+* [Monkeys](https://vimeo.com/97928714)
+
+#To Do
+* Getting Started page for each board/library
+* Al: finish  and add overview of the different BLE boards and products
+* Full walkthrough of creating a custom service in nRFGoStudio
+* Installing BGScript and CC Debugger on Mac?
+* Full walkthrough of doing same in BGScript
+* Tackle the phoneGap Plugin
+
 
 
 #List of Devices and Libraries
