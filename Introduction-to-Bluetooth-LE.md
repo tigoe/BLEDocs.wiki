@@ -110,7 +110,7 @@ There are 4 things a central device can do with a characteristic:
 
 The direction of *read* and *write* can get a little confusing when you consider a system that includes a microcontroller like an Arduino. The microcontroller writes data from its sensors to the peripheral's characteristics so that central devices can read those characteristics. Alternately, a central device might write to a peripheral's characteristics, then the microcontroller would read from the peripheral to control its actuators. If one end writes, the other end reads. nRFgo Studio, Nordic Semiconductor's tool for configuring their radios, has helpful arrows indicating which direction data travels over the air.
 
-![How a microcontroller and a peripheral device radio interact with a central device](images/read-write-diagram.png)
+![How a microcontroller and a peripheral device radio interact with a central device](images/write-read-diagram.png)
 
 
 ### Advertising and GAP
