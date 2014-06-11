@@ -5,6 +5,7 @@ Bluetooth 4.0 includes both traditional Bluetooth, now labeled “Bluetooth Clas
 If you’ve used other digital radios with a microcontroller, including classic Bluetooth radios, you’re probably used to thinking about the radios as an asynchronous serial connection. It works similar to a phone call between two phones - once you establish a connection, each person talks as the other listens and vice versa. They stay connected, even if neither person is saying anything until they hang up and the call is ended.  
 
 ![Serial radio devices communicate using point-to-point, dedicated sessions, like a telephone call](images/radio-telephone-model.png)
+
 *Serial radio devices communicate using point-to-point, dedicated sessions, like a telephone call.*
 
 But that’s not how Bluetooth LE works.
