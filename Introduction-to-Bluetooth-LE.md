@@ -67,9 +67,9 @@ In order to write custom services and characteristics, you'll need the toolchain
 ### Service design patterns
 Having too many services can fill the configuration memory of your BLE device and make it complicated to deliver or use the service. There are different patterns of how to define services and characteristics. [Apple's Notification Center Service (ANCS)](https://developer.apple.com/library/ios/documentation/CoreBluetooth/Reference/AppleNotificationCenterServiceSpecification/Introduction/Introduction.html), for example, has a very small number of characteristics, but can also be hard to understand.
 
-A characteristic value can be up to 20 bytes long. This is a key constraint in designing services. Given this limit, you might consider storing your data as raw bytes rather than strings. While this is more efficient, it will also make for more complicated debugging in development. Below are a few possible examples of patterns for designing space-efficient characteristics. 
+A characteristic value can be up to 20 bytes long. This is a key constraint in designing services. Given this limit, you should consider how best to store data about your sensors and actuators most effectively for your application. Below are a few possible patterns. 
 
-The simplest design pattern is to store one sensor or actuator value per characteristic. For example:
+The simplest design pattern is to store one sensor or actuator value per characteristic, in ASCII encoded values. For example:
 
 Characteristic  | Value 
 ----------------|------
@@ -77,57 +77,78 @@ Accelerometer X |  200
 Accelerometer Y |  134
 Accelerometer Z |  150
 
+This is also the most expensive in memory terms, and would take the longest to read. But it's the simplest for development and debugging.
 
+You could also combine readings into a single characteristic, when a given sensor or actuator has multiple values associated with it. For example:
 
-If you have a lot of sensors connected to your peripheral, you might combine readings of multiple sensors in a single characteristic. Suppose that each sensor reading is one byte and you have 5 sensors. Then you could have a 5-byte characteristic, with each byte corresponding to the reading from a sensor.
+Characteristic           | Value 
+-------------------------|------
+Motor Speed, Direction   |  150,1
+Accelerometer X, Y, Z    |  200,133,150
 
-If you have many different actuators that you want to control from the central, instead of a separate characteristic for each one, you might have a single characteristic, and write the number of the actuator to the characteristic to turn it on and off. For example, you might have two characteristics, "Actuator on" and "Actuator off", and 20 actuators numbered 0 through 19. Then write the number of the actuator to "Actuator on" to turn it on, and to "Actuator off" to turn it off. This gets complicated if you want to turn on multiple actuators, however.
+This is more efficient, but you need to be careful not to exceed the 20-byte limit. The accelerometer characteristic above, for example, takes 11 bytes as a ASCII-encoded string.
 
-If the actuators are motors, the commands may not just be "on" and "off", but a motor speed that will be fed into PWM (analogWrite on Arduino). A design pattern to implement this in a single characteristic would be to have two bytes, where the first byte is the motor's number, and the second byte is the PWM speed (where 0 indicates that the motor should be turned off). Again, this would be overkill if you only have a single motor. In that case you could just have a single byte.
+You could also consider storing data for multiple sensors or actuators as binary rather than ASCII encoded values. This might complicate programming and debugging on the receiving end, but it saves you space. For example, imagine you are controlling a string of RGB lights. A binary string in which data is stored as repeating patterns of red, green, and blue values would look like this:
 
-There are many application areas that have older standard data protocols that could fit in 20 bytes and could be implemented on top of Bluetooth LE. When designing a new service, it's worthwhile to look to see what industry standard already exists for your application. For example, the DMX-512 standard or ACN standard for lighting; the MIDI standard for musical controllers, samplers and synths; and so forth.
+Characteristic                      | Value 
+------------------------------------|------
+3 channels of lights, RGB pattern   |  <0x00><0x45<0xFF><0x34><0x9A<0x12><0x56><0x23<0x1A>
+
+This pattern would allow you to store up to 6 channels of RGB lighting values per 20-byte characteristic.
+
+The design patterns for sending data in Bluetooth LE characteristics are not unlike those for sending data over a serial port; you just have to consider the 20-byte limit per characteristic and plan accordingly. 
+
+There are many applications that have older standard data protocols that could fit in 20 bytes and could be implemented on top of Bluetooth LE. When designing a new service, it's worthwhile to look to see what industry standard already exists for your application. For example, the DMX-512 standard or ACN standard for lighting; the MIDI standard for musical controllers, samplers and synths; and so forth.
 
 ### Read/write/notify/indicate
 
-From the central's point of view, there are 4 things it can do "to" a characteristic:
+There are 4 things a central device can do with a characteristic:
 
 * **Read**. Ask the peripheral to send back the current value of the characteristic. Often used for characteristics that don't change very often, for example characteristics used for configuration, version numbers, etc.
 * **Write**. Modify the value of the characteristic. Often used for things that are like commands, for example telling the peripheral to turn a motor on or off.
 * **Indicate** and **Notify**. Ask the peripheral to continuously send updated values of the characteristic, without the central having to constantly ask for it.
 
-The direction of "read" and "write" can get a little confusing when you look at things from the point of view of your Arduino connected to the peripheral, since if one end writes, the other end reads. nRFgo Studio has helpful arrows indicating which direction data travels over the air:
+The direction of *read* and *write* can get a little confusing when you consider a system that includes a microcontroller like an Arduino. The microcontroller writes data from its sensors to the peripheral's characteristics so that central devices can read those characteristics. Alternately, a central device might write to a peripheral's characteristics, then the microcontroller would read from the peripheral to control its actuators. If one end writes, the other end reads. nRFgo Studio, Nordic Semiconductor's tool for configuring their radios, has helpful arrows indicating which direction data travels over the air.
+
+![How a microcontroller and a peripheral device radio interact with a central device](images/read-write-diagram.png)
+
 
 ### Advertising and GAP
 
-Advertising is how BLE devices let other devices know that they exist. Advertising packets can contain a device name, some other information, and also a list of the services it provides. iOS apps using Core Bluetooth will typically try to discover peripherals that advertise a certain service it is looking for, so that it will not have to sift through all the peripherals that might be in the area.
+BLE devices let other devices know that they exist by **advertising** using the **General Advertising Profile (GAP)**. Advertising packets can contain a device name, some other information, and also a list of the services it provides. iOS apps using Core Bluetooth will typically try to discover peripherals that advertise a particular service it is looking for, so that it will not have to sift through all the peripherals that might be in the area.
 
 Advertising packets have a limited size. You will only be able to fit a single 128-bit service UUID in the packet. Make sure the device name is not too long, or you won't even be able to fit that.
 
-You can provide additional services that are not advertised. Central will learn about them through the connection/bonding process. Non-advertised services cannot be used to discover devices. Sometimes this is not an issue. You may have a custom device with a custom service, but in your app you may know that it also provides the Battery Service and other services.
+You can provide additional services that are not advertised. Central devices will learn about these through the connection/bonding process. Non-advertised services cannot be used to discover devices, though. Sometimes this is not an issue. For example, you may have a custom peripheral device with a custom service, but in your central device app you may know that it also provides the Battery Service and other services.
 
 GAP also supports so-called Broadcast packets, which send out information without expecting to open a connection with anyone. Apple's iBeacon technology relies on Broadcast packets.
 
 ### GATT
 
-The Bluetooth LE protocol operates on multiple layers. GATT is the layer that defines services and characteristics and enables read/write/notify/indicate operations on them. In nRFgo Studio, GATT related things are defined in the tab "GATT Services".
+The Bluetooth LE protocol operates on multiple layers. **General Attribute Profile (GATT)** is the layer that defines services and characteristics and enables read/write/notify/indicate operations on them. In nRFgo Studio, GATT-related things are defined in the GATT Services tab.
 
 There are also lower layers of the specification, for example the L2CAP layer that handles connections. In most circumstances, you will not encounter BLE related acronyms other than GATT and GAP.
 
-When reading more about GATT, you may encounter GATT concepts of a "server" and "client". These don't always correspond to central and peripherals. In most cases, the peripheral is the GATT server (since it provides the services and characteristics), while the central is the GATT client.
+When reading more about GATT, you may encounter GATT concepts of a "server" and "client". These don't always correspond to central and peripherals. In most cases, though, the peripheral is the GATT server (since it provides the services and characteristics), while the central is the GATT client.
 
 ### Connection Characteristics
-When a peripheral tries to connect to (look for) a master, it will send out "connect" packets at regular intervals. Most BLE devices will not be connected most of the time, so the connection interval is an important determinant of battery life. In general, you can let this interval be longer than you might expect. If you switch from a very short connection interval to, say, a 1-second one, the consequence would be that it will take the central up to 1 second to connect. For most applications this is not a big deal.
+When a peripheral tries to connect to (look for) a central, it will send out "connect" packets at regular intervals. Most BLE devices will not be connected most of the time, so the connection interval is an important determinant of battery life. In general, you can let this interval be longer than you might expect. You can switch from a very short connection interval  (a few milliseconds) to, say, a 1-second one with little consequence. For most applications a one-second lag on connection time is not a big deal.
 
 It is easiest to use BLE without any security. BLE also defines various security schemes, that depend on what kind of user interface is connected to central or peripheral. For example, if the peripheral has a display that can display a pairing code, and the central has a way to enter that (this would be the case if central is a phone or computer), then a higher level of security can be achieved than if both central and peripheral have neither a display nor a keypad.
 
 BLE security has already been broken. For sensitive applications, it is also possible to create a security layer on top of BLE, by encrypting or authenticating the actual value that is read or written to a characteristic.
+
+
 # Software
 
 ##Configuration Tools
 
 In this section, we're mainly discussing two toolchains, from Texas Instruments and from Nordic Semiconductor, the two largest vendors of Bluetooth LE chipsets at the moment.  One general caveat about the difference between the Nordic and TI toolchains: The Nordic toolchain stops you from doing things that break the BLE standards, but the TI toolchain doesn't.
+
 ### nRFgo Studio
-nRF8001 does not let you define services and characteristics directly from your Arduino code. Instead, they must be defined in nRFgo Studio, a Windows application (which can run on Mac with TK).
+Nordic Semiconductor's toolchain for radio firmware development is called [nRFGo Studio](http://www.nordicsemi.com/chi/nordic/Products/nRFgo-Studio/nRFgo-Studio-Win32/22286). It runw on Windows, but can run on OSX and Linux using Wine. Instructions for running it on OSX can be found  [here](Getting-Started-with-nRF-Studio-Go-on-OSX-and-Linux)
+
+The nRF8001 radio does not let you define services and characteristics directly from your Arduino code. Instead, they must be defined in nRFgo Studio.
 
 Use File -> New -> nRF8001 to start working on a new configuration.
 

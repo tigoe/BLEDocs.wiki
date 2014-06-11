@@ -1,0 +1,967 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ActiveLayerIndex</key>
+	<integer>0</integer>
+	<key>ApplicationVersion</key>
+	<array>
+		<string>com.omnigroup.OmniGrafflePro</string>
+		<string>139.18.0.187838</string>
+	</array>
+	<key>AutoAdjust</key>
+	<true/>
+	<key>BackgroundGraphic</key>
+	<dict>
+		<key>Bounds</key>
+		<string>{{0, 0}, {1152, 733}}</string>
+		<key>Class</key>
+		<string>SolidGraphic</string>
+		<key>ID</key>
+		<integer>2</integer>
+		<key>Style</key>
+		<dict>
+			<key>shadow</key>
+			<dict>
+				<key>Draws</key>
+				<string>NO</string>
+			</dict>
+			<key>stroke</key>
+			<dict>
+				<key>Draws</key>
+				<string>NO</string>
+			</dict>
+		</dict>
+	</dict>
+	<key>BaseZoom</key>
+	<integer>0</integer>
+	<key>CanvasOrigin</key>
+	<string>{0, 0}</string>
+	<key>ColumnAlign</key>
+	<integer>1</integer>
+	<key>ColumnSpacing</key>
+	<real>36</real>
+	<key>CreationDate</key>
+	<string>2014-06-11 18:00:54 +0000</string>
+	<key>Creator</key>
+	<string>Tom Igoe</string>
+	<key>DisplayScale</key>
+	<string>1 0/72 in = 1 0/72 in</string>
+	<key>GraphDocumentVersion</key>
+	<integer>8</integer>
+	<key>GraphicsList</key>
+	<array>
+		<dict>
+			<key>Bounds</key>
+			<string>{{434, 163.75}, {149, 28}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>FitText</key>
+			<string>YES</string>
+			<key>Flow</key>
+			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>BentonSans-Book</string>
+				<key>Size</key>
+				<real>12</real>
+			</dict>
+			<key>ID</key>
+			<integer>40</integer>
+			<key>Magnets</key>
+			<array>
+				<string>{0, 1}</string>
+				<string>{0, -1}</string>
+				<string>{1, 0}</string>
+				<string>{-1, 0}</string>
+			</array>
+			<key>Shape</key>
+			<string>Diamond</string>
+			<key>Style</key>
+			<dict>
+				<key>fill</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>stroke</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+			</dict>
+			<key>Text</key>
+			<dict>
+				<key>Text</key>
+				<string>{\rtf1\ansi\ansicpg1252\cocoartf1265\cocoasubrtf200
+\cocoascreenfonts1{\fonttbl\f0\fnil\fcharset0 BentonSans-Book;}
+{\colortbl;\red255\green255\blue255;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\qc
+
+\f0\fs24 \cf0 ...so that central device\
+can read from peripheral.}</string>
+				<key>VerticalPad</key>
+				<integer>0</integer>
+			</dict>
+			<key>TextRelativeArea</key>
+			<string>{{0, 0}, {1, 1}}</string>
+			<key>Wrap</key>
+			<string>NO</string>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{140.98922729492188, 122.5}, {139, 42}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>FitText</key>
+			<string>YES</string>
+			<key>Flow</key>
+			<string>Resize</string>
+			<key>FontInfo</key>
+			<dict>
+				<key>Font</key>
+				<string>BentonSans-Book</string>
+				<key>Size</key>
+				<real>12</real>
+			</dict>
+			<key>ID</key>
+			<integer>39</integer>
+			<key>Magnets</key>
+			<array>
+				<string>{0, 1}</string>
+				<string>{0, -1}</string>
+				<string>{1, 0}</string>
+				<string>{-1, 0}</string>
+			</array>
+			<key>Shape</key>
+			<string>Diamond</string>
+			<key>Style</key>
+			<dict>
+				<key>fill</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>stroke</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+			</dict>
+			<key>Text</key>
+			<dict>
+				<key>Text</key>
+				<string>{\rtf1\ansi\ansicpg1252\cocoartf1265\cocoasubrtf200
+\cocoascreenfonts1{\fonttbl\f0\fnil\fcharset0 BentonSans-Book;}
+{\colortbl;\red255\green255\blue255;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\qc
+
+\f0\fs24 \cf0 Microcontroller\
+writes to characteristic \
+to peripheral...}</string>
+				<key>VerticalPad</key>
+				<integer>0</integer>
+			</dict>
+			<key>TextRelativeArea</key>
+			<string>{{0, 0}, {1, 1}}</string>
+			<key>Wrap</key>
+			<string>NO</string>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{466.26077533726561, 59.482531128773303}, {47.5, 43.782508133950095}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>HFlip</key>
+			<string>YES</string>
+			<key>ID</key>
+			<integer>32</integer>
+			<key>Rotation</key>
+			<real>169.43778991699219</real>
+			<key>Shape</key>
+			<string>Bezier</string>
+			<key>ShapeData</key>
+			<dict>
+				<key>UnitPoints</key>
+				<array>
+					<string>{-0.40907682432881032, -0.49999999999999956}</string>
+					<string>{-0.46671167083508536, -0.39969984391883706}</string>
+					<string>{-0.5, -0.28124624804898479}</string>
+					<string>{-0.5, -0.15435226317685213}</string>
+					<string>{-0.49998893340120842, 0.20703565854244221}</string>
+					<string>{-0.22996392288793954, 0.49998799375675329}</string>
+					<string>{0.10314070073703574, 0.50000000000000044}</string>
+					<string>{0.25510723534228985, 0.50000000000000044}</string>
+					<string>{0.39393771718200155, 0.4390322967943332}</string>
+					<string>{0.50000000000000044, 0.33839596590226906}</string>
+					<string>{0.50000000000000044, 0.33839596590226906}</string>
+					<string>{0.49264071180363445, 0.32942730219714234}</string>
+					<string>{0.49264071180363445, 0.32942730219714234}</string>
+					<string>{0.38852615037294491, 0.42817865289950774}</string>
+					<string>{0.25229631924924201, 0.48798175051026504}</string>
+					<string>{0.10314070073703574, 0.4879937567535122}</string>
+					<string>{-0.060379363006573428, 0.48798175051026504}</string>
+					<string>{-0.20836192204687798, 0.41610037219354101}</string>
+					<string>{-0.31551979814523756, 0.29985592508104242}</string>
+					<string>{-0.42267767424359803, 0.18359947172529756}</string>
+					<string>{-0.48893340120847251, 0.02303998079001035}</string>
+					<string>{-0.48893340120847251, -0.15435226317685213}</string>
+					<string>{-0.48893340120847251, -0.27888101812942656}</string>
+					<string>{-0.45626480157588345, -0.3951254652419256}</string>
+					<string>{-0.39973661494876156, -0.49356465361988278}</string>
+					<string>{-0.39973661494876156, -0.49356465361988278}</string>
+					<string>{-0.40907682432881032, -0.49999999999999956}</string>
+					<string>{-0.40907682432881032, -0.49999999999999956}</string>
+				</array>
+			</dict>
+			<key>Style</key>
+			<dict>
+				<key>fill</key>
+				<dict>
+					<key>Color</key>
+					<dict>
+						<key>b</key>
+						<string>0.0758775</string>
+						<key>g</key>
+						<string>0.076941</string>
+						<key>r</key>
+						<string>0.0798817</string>
+					</dict>
+				</dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>stroke</key>
+				<dict>
+					<key>Width</key>
+					<real>0.25</real>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{473.54773633997718, 66.248414323475458}, {35.830797237776949, 33.016920829552227}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>HFlip</key>
+			<string>YES</string>
+			<key>ID</key>
+			<integer>33</integer>
+			<key>Rotation</key>
+			<real>169.43778991699219</real>
+			<key>Shape</key>
+			<string>Bezier</string>
+			<key>ShapeData</key>
+			<dict>
+				<key>UnitPoints</key>
+				<array>
+					<string>{-0.40990713436908566, -0.49999999999999956}</string>
+					<string>{-0.46702023091706568, -0.39988855277821944}</string>
+					<string>{-0.5, -0.28183410284986454}</string>
+					<string>{-0.5, -0.15543703231969275}</string>
+					<string>{-0.5, 0.20654354402165254}</string>
+					<string>{-0.22960403738098289, 0.49998407896831765}</string>
+					<string>{0.10394935668911298, 0.5}</string>
+					<string>{0.25548318002435355, 0.5}</string>
+					<string>{0.39397473702741959, 0.43943639547842661}</string>
+					<string>{0.5, 0.33940455341506226}</string>
+					<string>{0.5, 0.33940455341506226}</string>
+					<string>{0.49024397400349162, 0.32751154274797045}</string>
+					<string>{0.49024397400349162, 0.32751154274797045}</string>
+					<string>{0.38680075700893468, 0.42504378283712807}</string>
+					<string>{0.25177148893094436, 0.48406304728546523}</string>
+					<string>{0.10394935668911298, 0.48407896831714758}</string>
+					<string>{-0.058792893505273724, 0.48406304728546523}</string>
+					<string>{-0.20607220926308933, 0.41249800987104024}</string>
+					<string>{-0.31272831301439119, 0.29676803056838175}</string>
+					<string>{-0.41938441676569393, 0.18100620920235677}</string>
+					<string>{-0.48532928421577681, 0.021190893169877434}</string>
+					<string>{-0.48532928421577681, -0.15543703231969275}</string>
+					<string>{-0.48532928421577681, -0.27872950167170707}</string>
+					<string>{-0.45320041664832811, -0.39382263970705278}</string>
+					<string>{-0.39751037953141655, -0.49146632701799131}</string>
+					<string>{-0.39751037953141655, -0.49146632701799131}</string>
+					<string>{-0.40990713436908566, -0.49999999999999956}</string>
+					<string>{-0.40990713436908566, -0.49999999999999956}</string>
+				</array>
+			</dict>
+			<key>Style</key>
+			<dict>
+				<key>fill</key>
+				<dict>
+					<key>Color</key>
+					<dict>
+						<key>b</key>
+						<string>0.0758775</string>
+						<key>g</key>
+						<string>0.076941</string>
+						<key>r</key>
+						<string>0.0798817</string>
+					</dict>
+				</dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>stroke</key>
+				<dict>
+					<key>Width</key>
+					<real>0.25</real>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{480.83526673068252, 73.015033382189671}, {24.161068812111292, 22.250282198269158}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>HFlip</key>
+			<string>YES</string>
+			<key>ID</key>
+			<integer>34</integer>
+			<key>Rotation</key>
+			<real>169.43778991699219</real>
+			<key>Shape</key>
+			<string>Bezier</string>
+			<key>ShapeData</key>
+			<dict>
+				<key>UnitPoints</key>
+				<array>
+					<string>{-0.41151578443530745, -0.5}</string>
+					<string>{-0.46766964732502281, -0.40025515025515013}</string>
+					<string>{-0.50000000000000089, -0.28302778302778364}</string>
+					<string>{-0.50000000000000089, -0.15755528255528173}</string>
+					<string>{-0.50000000000000089, 0.20560858060858056}</string>
+					<string>{-0.22889062941931559, 0.5}</string>
+					<string>{0.10555229206100503, 0.5}</string>
+					<string>{0.25621695711768044, 0.5}</string>
+					<string>{0.39404521027783179, 0.4402523152523159}</string>
+					<string>{0.49999999999999911, 0.34138159138159185}</string>
+					<string>{0.49999999999999911, 0.34138159138159185}</string>
+					<string>{0.48553184082849121, 0.32373369873370006}</string>
+					<string>{0.48553184082849121, 0.32373369873370006}</string>
+					<string>{0.38340621804494823, 0.41889529389529478}</string>
+					<string>{0.25069077301307541, 0.47637497637497717}</string>
+					<string>{0.10555229206100503, 0.47637497637497717}</string>
+					<string>{-0.055707851967888189, 0.47637497637497717}</string>
+					<string>{-0.20158605835128274, 0.40545265545265696}</string>
+					<string>{-0.30725801187912083, 0.29070591570591642}</string>
+					<string>{-0.41292996540695803, 0.17593555093555135}</string>
+					<string>{-0.47824336966690684, 0.017529767529767426}</string>
+					<string>{-0.47824336966690684, -0.15755528255528173}</string>
+					<string>{-0.47824336966690684, -0.27839727839727768}</string>
+					<string>{-0.44715314492091451, -0.39125401625401679}</string>
+					<string>{-0.39315318843417568, -0.48733698733698816}</string>
+					<string>{-0.39315318843417568, -0.48733698733698816}</string>
+					<string>{-0.41151578443530745, -0.5}</string>
+					<string>{-0.41151578443530745, -0.5}</string>
+				</array>
+			</dict>
+			<key>Style</key>
+			<dict>
+				<key>fill</key>
+				<dict>
+					<key>Color</key>
+					<dict>
+						<key>b</key>
+						<string>0.0758775</string>
+						<key>g</key>
+						<string>0.076941</string>
+						<key>r</key>
+						<string>0.0798817</string>
+					</dict>
+				</dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>stroke</key>
+				<dict>
+					<key>Width</key>
+					<real>0.25</real>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{490.01077533726561, 81.848955888699948}, {69.989227294921875, 69.5}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>HFlip</key>
+			<string>YES</string>
+			<key>ID</key>
+			<integer>35</integer>
+			<key>Shape</key>
+			<string>Rectangle</string>
+			<key>Style</key>
+			<dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+			</dict>
+			<key>Text</key>
+			<dict>
+				<key>Text</key>
+				<string>{\rtf1\ansi\ansicpg1252\cocoartf1265\cocoasubrtf200
+\cocoascreenfonts1{\fonttbl\f0\fnil\fcharset0 BentonSans-Book;}
+{\colortbl;\red255\green255\blue255;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
+
+\f0\fs24 \cf0 BLE\
+Radio\
+(central)}</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>Class</key>
+			<string>Group</string>
+			<key>Graphics</key>
+			<array>
+				<dict>
+					<key>Bounds</key>
+					<string>{{39.489227294921875, 105.25}, {95, 14}}</string>
+					<key>Class</key>
+					<string>ShapedGraphic</string>
+					<key>FitText</key>
+					<string>YES</string>
+					<key>Flow</key>
+					<string>Resize</string>
+					<key>FontInfo</key>
+					<dict>
+						<key>Font</key>
+						<string>BentonSans-Book</string>
+						<key>Size</key>
+						<real>12</real>
+					</dict>
+					<key>ID</key>
+					<integer>37</integer>
+					<key>Magnets</key>
+					<array>
+						<string>{0, 1}</string>
+						<string>{0, -1}</string>
+						<string>{1, 0}</string>
+						<string>{-1, 0}</string>
+					</array>
+					<key>Shape</key>
+					<string>Diamond</string>
+					<key>Style</key>
+					<dict>
+						<key>fill</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+						<key>shadow</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+						<key>stroke</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+					</dict>
+					<key>Text</key>
+					<dict>
+						<key>Text</key>
+						<string>{\rtf1\ansi\ansicpg1252\cocoartf1265\cocoasubrtf200
+\cocoascreenfonts1{\fonttbl\f0\fnil\fcharset0 BentonSans-Book;}
+{\colortbl;\red255\green255\blue255;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\qc
+
+\f0\fs24 \cf0 Microcontroller}</string>
+						<key>VerticalPad</key>
+						<integer>0</integer>
+					</dict>
+					<key>TextRelativeArea</key>
+					<string>{{0, 0}, {1, 1}}</string>
+					<key>Wrap</key>
+					<string>NO</string>
+				</dict>
+				<dict>
+					<key>Class</key>
+					<string>LineGraphic</string>
+					<key>ID</key>
+					<integer>38</integer>
+					<key>Points</key>
+					<array>
+						<string>{28.989227294921875, 44}</string>
+						<string>{140.98922729492188, 44}</string>
+						<string>{140.98922729492188, 190.5}</string>
+						<string>{111.23922729492188, 190.75}</string>
+						<string>{103.23922729492188, 198.75}</string>
+						<string>{46.989227294921875, 198.75}</string>
+						<string>{39.489227294921875, 190.75}</string>
+						<string>{28.989227294921875, 190.5}</string>
+						<string>{28.989227294921875, 44}</string>
+					</array>
+					<key>Style</key>
+					<dict>
+						<key>stroke</key>
+						<dict>
+							<key>HeadArrow</key>
+							<string>0</string>
+							<key>Legacy</key>
+							<true/>
+							<key>TailArrow</key>
+							<string>0</string>
+						</dict>
+					</dict>
+				</dict>
+			</array>
+			<key>ID</key>
+			<integer>36</integer>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{331.25, 56.633575240073355}, {47.5, 43.782508133950095}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>ID</key>
+			<integer>22</integer>
+			<key>Rotation</key>
+			<real>190.56221008300781</real>
+			<key>Shape</key>
+			<string>Bezier</string>
+			<key>ShapeData</key>
+			<dict>
+				<key>UnitPoints</key>
+				<array>
+					<string>{-0.40907682432881032, -0.49999999999999956}</string>
+					<string>{-0.46671167083508536, -0.39969984391883706}</string>
+					<string>{-0.5, -0.28124624804898479}</string>
+					<string>{-0.5, -0.15435226317685213}</string>
+					<string>{-0.49998893340120842, 0.20703565854244221}</string>
+					<string>{-0.22996392288793954, 0.49998799375675329}</string>
+					<string>{0.10314070073703574, 0.50000000000000044}</string>
+					<string>{0.25510723534228985, 0.50000000000000044}</string>
+					<string>{0.39393771718200155, 0.4390322967943332}</string>
+					<string>{0.50000000000000044, 0.33839596590226906}</string>
+					<string>{0.50000000000000044, 0.33839596590226906}</string>
+					<string>{0.49264071180363445, 0.32942730219714234}</string>
+					<string>{0.49264071180363445, 0.32942730219714234}</string>
+					<string>{0.38852615037294491, 0.42817865289950774}</string>
+					<string>{0.25229631924924201, 0.48798175051026504}</string>
+					<string>{0.10314070073703574, 0.4879937567535122}</string>
+					<string>{-0.060379363006573428, 0.48798175051026504}</string>
+					<string>{-0.20836192204687798, 0.41610037219354101}</string>
+					<string>{-0.31551979814523756, 0.29985592508104242}</string>
+					<string>{-0.42267767424359803, 0.18359947172529756}</string>
+					<string>{-0.48893340120847251, 0.02303998079001035}</string>
+					<string>{-0.48893340120847251, -0.15435226317685213}</string>
+					<string>{-0.48893340120847251, -0.27888101812942656}</string>
+					<string>{-0.45626480157588345, -0.3951254652419256}</string>
+					<string>{-0.39973661494876156, -0.49356465361988278}</string>
+					<string>{-0.39973661494876156, -0.49356465361988278}</string>
+					<string>{-0.40907682432881032, -0.49999999999999956}</string>
+					<string>{-0.40907682432881032, -0.49999999999999956}</string>
+				</array>
+			</dict>
+			<key>Style</key>
+			<dict>
+				<key>fill</key>
+				<dict>
+					<key>Color</key>
+					<dict>
+						<key>b</key>
+						<string>0.0758775</string>
+						<key>g</key>
+						<string>0.076941</string>
+						<key>r</key>
+						<string>0.0798817</string>
+					</dict>
+				</dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>stroke</key>
+				<dict>
+					<key>Width</key>
+					<real>0.25</real>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{335.63224175951143, 63.399458434775525}, {35.830797237776949, 33.016920829552227}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>ID</key>
+			<integer>23</integer>
+			<key>Rotation</key>
+			<real>190.56221008300781</real>
+			<key>Shape</key>
+			<string>Bezier</string>
+			<key>ShapeData</key>
+			<dict>
+				<key>UnitPoints</key>
+				<array>
+					<string>{-0.40990713436908566, -0.49999999999999956}</string>
+					<string>{-0.46702023091706568, -0.39988855277821944}</string>
+					<string>{-0.5, -0.28183410284986454}</string>
+					<string>{-0.5, -0.15543703231969275}</string>
+					<string>{-0.5, 0.20654354402165254}</string>
+					<string>{-0.22960403738098289, 0.49998407896831765}</string>
+					<string>{0.10394935668911298, 0.5}</string>
+					<string>{0.25548318002435355, 0.5}</string>
+					<string>{0.39397473702741959, 0.43943639547842661}</string>
+					<string>{0.5, 0.33940455341506226}</string>
+					<string>{0.5, 0.33940455341506226}</string>
+					<string>{0.49024397400349162, 0.32751154274797045}</string>
+					<string>{0.49024397400349162, 0.32751154274797045}</string>
+					<string>{0.38680075700893468, 0.42504378283712807}</string>
+					<string>{0.25177148893094436, 0.48406304728546523}</string>
+					<string>{0.10394935668911298, 0.48407896831714758}</string>
+					<string>{-0.058792893505273724, 0.48406304728546523}</string>
+					<string>{-0.20607220926308933, 0.41249800987104024}</string>
+					<string>{-0.31272831301439119, 0.29676803056838175}</string>
+					<string>{-0.41938441676569393, 0.18100620920235677}</string>
+					<string>{-0.48532928421577681, 0.021190893169877434}</string>
+					<string>{-0.48532928421577681, -0.15543703231969275}</string>
+					<string>{-0.48532928421577681, -0.27872950167170707}</string>
+					<string>{-0.45320041664832811, -0.39382263970705278}</string>
+					<string>{-0.39751037953141655, -0.49146632701799131}</string>
+					<string>{-0.39751037953141655, -0.49146632701799131}</string>
+					<string>{-0.40990713436908566, -0.49999999999999956}</string>
+					<string>{-0.40990713436908566, -0.49999999999999956}</string>
+				</array>
+			</dict>
+			<key>Style</key>
+			<dict>
+				<key>fill</key>
+				<dict>
+					<key>Color</key>
+					<dict>
+						<key>b</key>
+						<string>0.0758775</string>
+						<key>g</key>
+						<string>0.076941</string>
+						<key>r</key>
+						<string>0.0798817</string>
+					</dict>
+				</dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>stroke</key>
+				<dict>
+					<key>Width</key>
+					<real>0.25</real>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{340.01443979447185, 70.166077493489723}, {24.161068812111292, 22.250282198269158}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>ID</key>
+			<integer>24</integer>
+			<key>Rotation</key>
+			<real>190.56221008300781</real>
+			<key>Shape</key>
+			<string>Bezier</string>
+			<key>ShapeData</key>
+			<dict>
+				<key>UnitPoints</key>
+				<array>
+					<string>{-0.41151578443530745, -0.5}</string>
+					<string>{-0.46766964732502281, -0.40025515025515013}</string>
+					<string>{-0.50000000000000089, -0.28302778302778364}</string>
+					<string>{-0.50000000000000089, -0.15755528255528173}</string>
+					<string>{-0.50000000000000089, 0.20560858060858056}</string>
+					<string>{-0.22889062941931559, 0.5}</string>
+					<string>{0.10555229206100503, 0.5}</string>
+					<string>{0.25621695711768044, 0.5}</string>
+					<string>{0.39404521027783179, 0.4402523152523159}</string>
+					<string>{0.49999999999999911, 0.34138159138159185}</string>
+					<string>{0.49999999999999911, 0.34138159138159185}</string>
+					<string>{0.48553184082849121, 0.32373369873370006}</string>
+					<string>{0.48553184082849121, 0.32373369873370006}</string>
+					<string>{0.38340621804494823, 0.41889529389529478}</string>
+					<string>{0.25069077301307541, 0.47637497637497717}</string>
+					<string>{0.10555229206100503, 0.47637497637497717}</string>
+					<string>{-0.055707851967888189, 0.47637497637497717}</string>
+					<string>{-0.20158605835128274, 0.40545265545265696}</string>
+					<string>{-0.30725801187912083, 0.29070591570591642}</string>
+					<string>{-0.41292996540695803, 0.17593555093555135}</string>
+					<string>{-0.47824336966690684, 0.017529767529767426}</string>
+					<string>{-0.47824336966690684, -0.15755528255528173}</string>
+					<string>{-0.47824336966690684, -0.27839727839727768}</string>
+					<string>{-0.44715314492091451, -0.39125401625401679}</string>
+					<string>{-0.39315318843417568, -0.48733698733698816}</string>
+					<string>{-0.39315318843417568, -0.48733698733698816}</string>
+					<string>{-0.41151578443530745, -0.5}</string>
+					<string>{-0.41151578443530745, -0.5}</string>
+				</array>
+			</dict>
+			<key>Style</key>
+			<dict>
+				<key>fill</key>
+				<dict>
+					<key>Color</key>
+					<dict>
+						<key>b</key>
+						<string>0.0758775</string>
+						<key>g</key>
+						<string>0.076941</string>
+						<key>r</key>
+						<string>0.0798817</string>
+					</dict>
+				</dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+				<key>stroke</key>
+				<dict>
+					<key>Width</key>
+					<real>0.25</real>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>Class</key>
+			<string>LineGraphic</string>
+			<key>Head</key>
+			<dict>
+				<key>ID</key>
+				<integer>12</integer>
+			</dict>
+			<key>ID</key>
+			<integer>13</integer>
+			<key>Points</key>
+			<array>
+				<string>{140.98922729492188, 114.25000643730164}</string>
+				<string>{275.50000203433461, 113.86460757502167}</string>
+			</array>
+			<key>Style</key>
+			<dict>
+				<key>stroke</key>
+				<dict>
+					<key>HeadArrow</key>
+					<string>0</string>
+					<key>Legacy</key>
+					<true/>
+					<key>TailArrow</key>
+					<string>0</string>
+				</dict>
+			</dict>
+			<key>Tail</key>
+			<dict>
+				<key>ID</key>
+				<integer>38</integer>
+				<key>Position</key>
+				<real>0.34794905781745911</real>
+			</dict>
+		</dict>
+		<dict>
+			<key>Bounds</key>
+			<string>{{276, 79}, {79, 69.5}}</string>
+			<key>Class</key>
+			<string>ShapedGraphic</string>
+			<key>ID</key>
+			<integer>12</integer>
+			<key>Shape</key>
+			<string>Rectangle</string>
+			<key>Style</key>
+			<dict>
+				<key>shadow</key>
+				<dict>
+					<key>Draws</key>
+					<string>NO</string>
+				</dict>
+			</dict>
+			<key>Text</key>
+			<dict>
+				<key>Text</key>
+				<string>{\rtf1\ansi\ansicpg1252\cocoartf1265\cocoasubrtf200
+\cocoascreenfonts1{\fonttbl\f0\fnil\fcharset0 BentonSans-Book;}
+{\colortbl;\red255\green255\blue255;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc
+
+\f0\fs24 \cf0 BLE\
+Radio\
+(peripheral)}</string>
+			</dict>
+		</dict>
+	</array>
+	<key>GridInfo</key>
+	<dict/>
+	<key>GuidesLocked</key>
+	<string>NO</string>
+	<key>GuidesVisible</key>
+	<string>YES</string>
+	<key>HPages</key>
+	<integer>2</integer>
+	<key>ImageCounter</key>
+	<integer>1</integer>
+	<key>KeepToScale</key>
+	<false/>
+	<key>Layers</key>
+	<array>
+		<dict>
+			<key>Lock</key>
+			<string>NO</string>
+			<key>Name</key>
+			<string>Layer 1</string>
+			<key>Print</key>
+			<string>YES</string>
+			<key>View</key>
+			<string>YES</string>
+		</dict>
+	</array>
+	<key>LayoutInfo</key>
+	<dict>
+		<key>Animate</key>
+		<string>NO</string>
+		<key>circoMinDist</key>
+		<real>18</real>
+		<key>circoSeparation</key>
+		<real>0.0</real>
+		<key>layoutEngine</key>
+		<string>dot</string>
+		<key>neatoSeparation</key>
+		<real>0.0</real>
+		<key>twopiSeparation</key>
+		<real>0.0</real>
+	</dict>
+	<key>LinksVisible</key>
+	<string>NO</string>
+	<key>MagnetsVisible</key>
+	<string>NO</string>
+	<key>MasterSheets</key>
+	<array/>
+	<key>ModificationDate</key>
+	<string>2014-06-11 19:20:31 +0000</string>
+	<key>Modifier</key>
+	<string>Tom Igoe</string>
+	<key>NotesVisible</key>
+	<string>NO</string>
+	<key>Orientation</key>
+	<integer>2</integer>
+	<key>OriginVisible</key>
+	<string>NO</string>
+	<key>PageBreaks</key>
+	<string>YES</string>
+	<key>PrintInfo</key>
+	<dict>
+		<key>NSBottomMargin</key>
+		<array>
+			<string>float</string>
+			<string>41</string>
+		</array>
+		<key>NSHorizonalPagination</key>
+		<array>
+			<string>coded</string>
+			<string>BAtzdHJlYW10eXBlZIHoA4QBQISEhAhOU051bWJlcgCEhAdOU1ZhbHVlAISECE5TT2JqZWN0AIWEASqEhAFxlwCG</string>
+		</array>
+		<key>NSLeftMargin</key>
+		<array>
+			<string>float</string>
+			<string>18</string>
+		</array>
+		<key>NSPaperSize</key>
+		<array>
+			<string>size</string>
+			<string>{612, 792}</string>
+		</array>
+		<key>NSPrintReverseOrientation</key>
+		<array>
+			<string>int</string>
+			<string>0</string>
+		</array>
+		<key>NSRightMargin</key>
+		<array>
+			<string>float</string>
+			<string>18</string>
+		</array>
+		<key>NSTopMargin</key>
+		<array>
+			<string>float</string>
+			<string>18</string>
+		</array>
+	</dict>
+	<key>PrintOnePage</key>
+	<false/>
+	<key>ReadOnly</key>
+	<string>NO</string>
+	<key>RowAlign</key>
+	<integer>1</integer>
+	<key>RowSpacing</key>
+	<real>36</real>
+	<key>SheetTitle</key>
+	<string>Canvas 1</string>
+	<key>SmartAlignmentGuidesActive</key>
+	<string>YES</string>
+	<key>SmartDistanceGuidesActive</key>
+	<string>YES</string>
+	<key>UniqueID</key>
+	<integer>1</integer>
+	<key>UseEntirePage</key>
+	<false/>
+	<key>VPages</key>
+	<integer>1</integer>
+	<key>WindowInfo</key>
+	<dict>
+		<key>CurrentSheet</key>
+		<integer>0</integer>
+		<key>ExpandedCanvases</key>
+		<array>
+			<dict>
+				<key>name</key>
+				<string>Canvas 1</string>
+			</dict>
+		</array>
+		<key>Frame</key>
+		<string>{{328, 4}, {710, 742}}</string>
+		<key>ListView</key>
+		<true/>
+		<key>OutlineWidth</key>
+		<integer>142</integer>
+		<key>RightSidebar</key>
+		<false/>
+		<key>ShowRuler</key>
+		<true/>
+		<key>Sidebar</key>
+		<true/>
+		<key>SidebarWidth</key>
+		<integer>120</integer>
+		<key>VisibleRegion</key>
+		<string>{{0, 0}, {575, 603}}</string>
+		<key>Zoom</key>
+		<real>1</real>
+		<key>ZoomValues</key>
+		<array>
+			<array>
+				<string>Canvas 1</string>
+				<real>1</real>
+				<real>2</real>
+			</array>
+		</array>
+	</dict>
+</dict>
+</plist>
