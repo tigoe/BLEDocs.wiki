@@ -1,5 +1,3 @@
-# Bluetooth LE Software
-
 ##Configuration Tools
 
 In this section, we're mainly discussing two toolchains, from Texas Instruments and from Nordic Semiconductor, the two largest vendors of Bluetooth LE chipsets at the moment.  One general caveat about the difference between the Nordic and TI toolchains: The Nordic toolchain stops you from doing things that break the BLE standards, but the TI toolchain doesn't.
