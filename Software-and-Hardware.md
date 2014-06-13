@@ -40,7 +40,7 @@ In general, you will see the following types of BLE boards:
 **Radio with microcontroller + more**: Known in the trade as "modules," these boards have a radio with microcontroller that runs some firmware. These can often run either standalone or together with an external microcontroller. For example, Laird's BL600 module has an nRF51822 and executes a special version of the BASIC programming language. You could either save and run your code, written in BASIC, directly on the module, or you could talk to it with an Arduino, and have the BASIC code sent from Arduino to BL600 over a UART serial connection. XBee is similar in that it can operate both standalone and connected to something else.
 
 ![Comparison of Bluetooth Modules](http://blog.upverter.com/images/bluetooth_module.jpg)
-
+__Via [Upverter](http://blog.upverter.com/picking-the-right-bluetooth-module)__
 
 In the following, we will assume that you have a board that has just the radio.
 #### SPI
