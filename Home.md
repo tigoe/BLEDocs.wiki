@@ -8,6 +8,7 @@ The intended audience for this is the casual programmer. We're assuming you've h
 * [An overview of Bluetooth LE](Introduction-to-Bluetooth-LE)
 * [Software and Hardware Guide](Software-and-Hardware)
 * Adafruit's [Introduction to Bluetooth LE](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)
+* [Connection Characteristics](connection-characteristics)
 
 # Video Explanations
 Shot by Jeff with Tom and Don talking
@@ -23,6 +24,7 @@ Shot by Jeff with Tom and Don talking
 * Installing BGScript and CC Debugger on Mac?
 * Full walkthrough of doing same in BGScript
 * Tackle the phoneGap Plugin
+* Add hard limit numbers to connection characteristics
 
 
 
