@@ -9,7 +9,7 @@ The nRF8001 radio does not let you define services and characteristics directly 
 
 Use File -> New -> nRF8001 to start working on a new configuration.
 
-[![Screen Capture](images/nRFGoStudioMac/nRFGo-creating-services-file.png)](nRFGo-creating-services-file.mp4)
+[![Screen Capture](images/nRFGoStudioMac/nRFGo-creating-services-file.png)](images/nRFGoStudioMac/nRFGo-creating-services-file.mp4)
 
 Before creating your own custom services, you may want to try creating a configuration using standard services. First of all, in the "Device" dropdown at the top, choose the version of nRF8001 on your module. This will probably be DX/D, but it may be CX/C for older boards.
 
