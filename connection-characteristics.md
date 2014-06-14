@@ -13,7 +13,7 @@ Normally peripherals send advertising packets on a regular interval, and central
 
 ### Timing
 
-There are no guarantees about the timing of when packets arrive when two devices are connected.  Since the central controls the timing, you can set some suggestions on the peripheral side, but it's up to the central device to decide if it wants to respect that request (assuming it even can).  That makes timing complicated when you need precise timing. In practice, Android/iOS seem able to to keep transactions to within 10ms (the min connection interval being 7.5ms, according to Kevin's tests).
+There are no guarantees about the timing of when packets arrive when two devices are connected.  Since the central controls the timing, you can set some suggestions on the peripheral side, but it's up to the central device to decide if it wants to respect that request (assuming it even can).  That makes timing complicated when you need precise timing. In practice, Android/iOS are usually able to keep transactions to within the min connection interval of 7.5ms, but if the central device is busy with other tasks or peripherals it may not be able to guarantee a fixed rate 100% of the time.
 
 
 ### Security
