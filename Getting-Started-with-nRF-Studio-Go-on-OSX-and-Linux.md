@@ -43,3 +43,32 @@ PlayOnMac requires a number of extra elements, including Microsoft fonts, XQuart
 ![Screenshot: CDC drivers installed](images/nRFGoStudioMac/step16.png)
 19. You'll get the main PlayOnMac screen, with nRFGoStudio as an item you can launch.  Now you're ready to launch nRFGoStudio to make some custom Bluetooth LE services.
 ![Screenshot: nRFGoStudio installed!](images/nRFGoStudioMac/step17.png)
+
+## Creating Custom Services with nRFGo Studio
+
+The nRF8001 radio does not let you define services and characteristics directly from your Arduino code. Instead, they must be defined in nRFgo Studio.
+
+Follow this example to generate the ```services.h``` configuration file for the [LED service example](https://github.com/tigoe/BLEDocs/tree/master/examples/nrf8001/led_service).
+
+[![Screen Capture](images/nRFGoStudioMac/nRFGo-creating-services-file.png)](images/nRFGoStudioMac/nRFGo-creating-services-file.mp4)
+
+Once you have generated the ```services.h``` file which defines the services and characteristics,
+
+1) Add a new tab to your Arduino project containing the ```services.h``` file
+
+3) Then go ahead and modify the generated ```services.h```:
+
+Change:
+```
+#include "hal_platform.h" 
+#include "aci.h"
+```
+
+to:
+```
+#include <stdint.h>
+#include <hal_platform.h>
+#include <aci.h>
+```
+
+See the [LED service example](https://github.com/tigoe/BLEDocs/tree/master/examples/nrf8001/led_service) for further details.
