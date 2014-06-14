@@ -9,6 +9,8 @@ The nRF8001 radio does not let you define services and characteristics directly 
 
 Use File -> New -> nRF8001 to start working on a new configuration.
 
+[![Screen Capture](images/nRFGoStudioMac/nRFGo-creating-services-file.png)](nRFGo-creating-services-file.mp4)
+
 Before creating your own custom services, you may want to try creating a configuration using standard services. First of all, in the "Device" dropdown at the top, choose the version of nRF8001 on your module. This will probably be DX/D, but it may be CX/C for older boards.
 
 In the "GATT Services" tab, you can drag in service templates from the right-hand side. That will launch a wizard with a step for each characteristic in that service. In the Properties section, you will have a number of checkboxes, to indicate how that characteristic will be used. We have also ticked "Notify", which is mandatory for Heart Rate Measurement, so we can stream heart rate data from peripheral to central.
