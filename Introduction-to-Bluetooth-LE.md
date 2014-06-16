@@ -92,7 +92,7 @@ You could also consider storing data for multiple sensors or actuators as binary
 
 Characteristic                      | Value 
 ------------------------------------|------
-3 channels of lights, RGB pattern   |  <0x00><0x45<0xFF><0x34><0x9A<0x12><0x56><0x23<0x1A>
+3 channels of lights, RGB pattern   | 0x00,0x45,0xFF,0x34,0x9A,0x12,0x56,0x24,0x1A
 
 This pattern would allow you to store up to 6 channels of RGB lighting values per 20-byte characteristic.
 
