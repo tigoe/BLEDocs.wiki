@@ -94,7 +94,7 @@ Characteristic                      | Value
 ------------------------------------|------
 3 channels of lights, RGB pattern   | 0x00,0x45,0xFF,0x34,0x9A,0x12,0x56,0x24,0x1A
 
-This pattern would allow you to store up to 6 channels of RGB lighting values per 20-byte characteristic.
+This pattern would allow you to store up to 6 channels of RGB lighting values per 20-byte characteristic. Each value in the example above represents a single byte value in hexadecimal notation, rather than an ASCII-encoded string.
 
 The design patterns for sending data in Bluetooth LE characteristics are not unlike those for sending data over a serial port; you just have to consider the 20-byte limit per characteristic and plan accordingly. 
 
