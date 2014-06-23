@@ -3,6 +3,8 @@ This is a draft API for an Arduino library for BLE. Current targets are:
 * nRF8001 with nRFgo Studio and `services.h`
 * nRF8001 configured directly from Arduino
 
+# Examples
+
 # Classes
 
 ## BLEPeripheral
