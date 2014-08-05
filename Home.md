@@ -32,11 +32,17 @@ Shot by Jeff with Tom and Don talking
 * [Getting Started with nRF Studio Go on OSX or Linux](Getting-Started-with-nRF-Studio-Go-on-OSX-and-Linux)
 * Sandeep's [noble library](https://github.com/sandeepmistry/noble) for creating BLE central devices in node.js
 * Sandeep's [bleno library](https://github.com/sandeepmistry/bleno) for creating BLE peripheral devices in node.js
-* nrf8001 bluetooth chip
- * Adafruit's [nrf8001 board](https://www.adafruit.com/products/1697) 
- * [library for the Adafruit board](https://github.com/adafruit/Adafruit_nRF8001/)
- * [Getting Started guide](https://learn.adafruit.com/getting-started-with-the-nrf8001-bluefruit-le-breakout) for the Adafruit board
- * [Guan's Arduino library](https://github.com/guanix/arduino-nrf8001) for the nrf8001
+* [nrf8001](http://www.nordicsemi.com/eng/Products/Bluetooth-R-low-energy/nRF8001) bluetooth chip
+ * Boards
+     * Adafruit's [nrf8001 board](https://www.adafruit.com/products/1697)
+     * RedBearLab's [BLE Shield](http://redbearlab.com/bleshield/), [Blend](http://redbearlab.com/blend/), and [Blend Micro](http://redbearlab.com/blendmicro/)
+     * [IMUduino BTLE](http://www.femtoduino.com/spex/imuduino-btle)
+ * Libraries
+     * [library for the Adafruit board](https://github.com/adafruit/Adafruit_nRF8001/)
+     * [Guan's Arduino library](https://github.com/guanix/arduino-nrf8001) for the nrf8001
+     * [Arduino BLEPeripheral](https://github.com/sandeepmistry/arduino-BLEPeripheral) custom BLE peripherals (without using nRFgo Studio)
+ * Guides
+   * [Getting Started guide](https://learn.adafruit.com/getting-started-with-the-nrf8001-bluefruit-le-breakout) for the Adafruit board
 *  [HackManhattan's nrf51822 breakout board](http://dangerousprototypes.com/2013/05/19/hackmanhattans-nordic-nrf51822-breakout-board/)
 * [Jeff Rowberg's breakout board](http://www.inmojo.com/store/jeff-rowberg/item/ble112-bluetooth-low-energy-breakout/) for the [BlueGiga BLE112 module](https://www.bluegiga.com/en-US/products/bluetooth-4.0-modules/ble112-bluetooth--smart-module/)
 * RedBear [BLEMini](http://redbearlab.com/blemini/)
@@ -49,4 +55,3 @@ Shot by Jeff with Tom and Don talking
  * http://tlfabian.blogspot.com/2013/05/programming-bluegiga-ble112-bluetooth.html
  * http://blog.bluetooth-smart.com/2012/09/16/programming-the-ble112-using-bgscript/
  * http://edisontus.blogspot.com/2014/01/getting-started-with-development.html
-
