@@ -47,7 +47,7 @@ _Note: There are a number of boards including the [RedBearLab BLE mini](http://r
 
 As mentioned above, Bluetooth devices are divided into two groups, **central** devices and **peripheral** devices. Central devices are clients. They read and write data from peripheral devices. Peripheral devices are servers. They provide data from sensors as readable characteristics, and provide read/writable characteristics to control actuators like motors, lights, and so forth.
 
-A device can theoretically be both central and peripheral, though in practice it depends on the radio and the software API. For example, the Nordic nRF8001  radio can only act as a  peripheral. The Nordic nRF51822 can be either central or peripheral. Apple's iOS can be a central or peripheral at the same time, as can most Linux devices, but Android devices as of version 4.4 cannot be central devices.
+A device can theoretically be both central and peripheral, though in practice it depends on the radio and the software API. For example, the Nordic nRF8001  radio can only act as a  peripheral. The Nordic nRF51822 can be either central or peripheral. Apple's iOS can be a central or peripheral at the same time, as can most Linux devices, but Android devices as of version 4.4 cannot be peripheral devices. Android 5.0 introduce act device as peripheral.
 
 
 ## Services, characteristics, and UUIDs
