@@ -4,7 +4,7 @@ This repository comes from a two-day working session in which we documented as m
 
 The intended audience for this is the casual programmer. We're assuming you've had an introduction to programming, most likely in something like [Arduino](http://www.arduino.cc),[Processing](http://www.processing.org),[PhoneGap](http://www.phonegap.com), or [node.js](http://www.nodejs.org). We assume you know basically what Bluetooth LE is, and that it's different from Bluetooth 2.0. We don't assume you're a professional programmer, and we'll do what we can to give you introductions to concepts you may not be familiar with as we go.
 
-#Getting Started Guides
+# Getting Started Guides
 * [An overview of Bluetooth LE](Introduction-to-Bluetooth-LE)
 * [Software and Hardware Guide](Software-and-Hardware)
 * Adafruit's [Introduction to Bluetooth LE](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/introduction)
@@ -17,7 +17,7 @@ Shot by Jeff with Tom and Don talking
 * [Devices](https://vimeo.com/97927252)
 * [Monkeys](https://vimeo.com/97928714)
 
-#To Do
+# To Do
 * Getting Started page for each board/library
 * Al: finish  and add overview of the different BLE boards and products
 * Full walkthrough of creating a custom service in nRFGoStudio
@@ -28,7 +28,7 @@ Shot by Jeff with Tom and Don talking
 
 
 
-#List of Devices and Libraries
+# List of Devices and Libraries
 * [Getting Started with nRF Studio Go on OSX or Linux](Getting-Started-with-nRF-Studio-Go-on-OSX-and-Linux)
 * Sandeep's [noble library](https://github.com/sandeepmistry/noble) for creating BLE central devices in node.js
 * Sandeep's [bleno library](https://github.com/sandeepmistry/bleno) for creating BLE peripheral devices in node.js
